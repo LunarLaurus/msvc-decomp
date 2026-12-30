@@ -1,0 +1,91 @@
+# The values reddington-x86gate scaffold filled into the template. "reddington-x86gate scaffold --refresh" writes the
+# template's own files (site/, the workflows and the others) again from them; to change one of those files for this
+# project, change a value here and refresh. Every other file belongs to the project.
+
+id = 'msvc-decomp'
+title = 'Microsoft Visual C++ compilers'
+publisher = 'Microsoft'
+build = 'Visual C++ 5.0 SP3 and 6.0 (build 8168)'
+rights = 'Microsoft'
+owner = 'LunarLaurus'
+sha256 = ['45187b0b6288240f73272a7c61e6329c50048a76e57db3bb87b6f0229e09e27d', 'd9220fdfaf355c81f26e7b03c5dc628ec72ff81c99dc38ed98b1ad4bdbbb309c', 'ee14a2603a1339f95db2e396751f7e51b50e421731229fb2416a01f974689d80', '4095e9e8de5ac4b13dbfe310abb8de711475b1a92c5f94375919947937f3237e', 'bf9f9c74f756fed96e13f7f9a4273495c7dde0a1fb968e3ef6d760ad6d73dfeb', '7f12a4a889c5a0277f12c391ca462657dc81ef7be769faf629331bd117983d5d', 'e27df3bb9a37058c85dad3fb7d1ed30b9e52d38fb6c0f66c8fdba0a11111d3d9', 'e75aecaf4073b0817ffb638cae5fff636b2e2d1a090daabf8f68dbc954515fae']
+
+[[version]]
+name = 'vc-6.0'
+title = 'Visual C++ 6.0 (build 8168)'
+
+[[version.file]]
+prefix = 'v6c2'
+title = 'C2.DLL'
+exe = 'BIN/C2.DLL'
+compiler = 'msvc-6.0-8168'
+flags = '/O2'
+code_end = '0x10799000'
+sha256 = '45187b0b6288240f73272a7c61e6329c50048a76e57db3bb87b6f0229e09e27d'
+
+[[version.file]]
+prefix = 'v6cl'
+title = 'CL.EXE'
+exe = 'BIN/CL.EXE'
+compiler = 'msvc-6.0-8168'
+flags = '/O1 /MD'
+code_end = '0x407000'
+sha256 = 'd9220fdfaf355c81f26e7b03c5dc628ec72ff81c99dc38ed98b1ad4bdbbb309c'
+
+[[version.file]]
+prefix = 'v6c1'
+title = 'C1.DLL'
+exe = 'BIN/C1.DLL'
+compiler = 'msvc-6.0-8168'
+flags = '/O2'
+code_end = '0x10652000'
+sha256 = 'ee14a2603a1339f95db2e396751f7e51b50e421731229fb2416a01f974689d80'
+
+[[version.file]]
+prefix = 'v6c1xx'
+title = 'C1XX.DLL'
+exe = 'BIN/C1XX.DLL'
+compiler = 'msvc-6.0-8168'
+flags = '/O2'
+code_end = '0x104BC000'
+sha256 = '4095e9e8de5ac4b13dbfe310abb8de711475b1a92c5f94375919947937f3237e'
+
+[[version]]
+name = 'vc-5.0'
+title = 'Visual C++ 5.0 SP3'
+
+[[version.file]]
+prefix = 'v5cl'
+title = 'cl.exe'
+exe = 'bin/cl.exe'
+compiler = 'msvc-5.0-sp3'
+flags = '/O1 /MD'
+code_end = '0x406000'
+sha256 = 'bf9f9c74f756fed96e13f7f9a4273495c7dde0a1fb968e3ef6d760ad6d73dfeb'
+
+[[version.file]]
+prefix = 'v5c1'
+title = 'c1.dll'
+exe = 'bin/c1.dll'
+compiler = 'msvc-5.0-sp3'
+flags = '/O2'
+code_end = '0x10650000'
+sha256 = '7f12a4a889c5a0277f12c391ca462657dc81ef7be769faf629331bd117983d5d'
+
+[[version.file]]
+prefix = 'v5c1xx'
+title = 'c1xx.dll'
+exe = 'bin/c1xx.dll'
+compiler = 'msvc-5.0-sp3'
+flags = '/O2'
+code_end = '0x104B9000'
+sha256 = 'e27df3bb9a37058c85dad3fb7d1ed30b9e52d38fb6c0f66c8fdba0a11111d3d9'
+
+[[version.file]]
+prefix = 'v5c2'
+title = 'c2.exe'
+exe = 'bin/c2.exe'
+compiler = 'msvc-5.0-sp3'
+flags = '/O2'
+code_end = '0x48D000'
+sha256 = 'e75aecaf4073b0817ffb638cae5fff636b2e2d1a090daabf8f68dbc954515fae'

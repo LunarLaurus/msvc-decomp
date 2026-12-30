@@ -1,0 +1,34 @@
+# Names that no address spells, and where CL.EXE has them: the import thunks of run-time functions the compiler calls
+# by itself for a block or string operation. Names and addresses only: no bytes.
+
+[[symbol]]
+name = "_strcmp"
+address = "0x00406606"
+
+[[symbol]]
+name = "_strcpy"
+address = "0x0040660c"
+
+[[symbol]]
+name = "_memset"
+address = "0x00406612"
+
+[[symbol]]
+name = "_strlen"
+address = "0x00406618"
+
+[[symbol]]
+name = "_memcpy"
+address = "0x00406626"
+
+[[symbol]]
+name = "_strcat"
+address = "0x0040662c"
+
+[[symbol]]
+name = "__except_handler3"
+address = "0x00406620"
+
+[[symbol]]
+name = "__controlfp"
+address = "0x00406770"

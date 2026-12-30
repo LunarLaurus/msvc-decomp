@@ -1,0 +1,81 @@
+# The modules of this game, written by "reddington-x86gate survey" from the game's folder. Do not edit the facts by
+# hand: they are read from each file again on every survey. A person owns "kind" once "confirmed = true", and owns
+# "compiler", "tables" and "sources"; the survey keeps those as they are.
+
+target = 'BIN/C2.DLL'
+
+[[module]]
+file = 'BIN/C2.DLL'
+format = 'pe'
+kind = 'game'
+confirmed = true
+why = 'given to the scaffold'
+maker = ''
+product = ''
+description = 'C2.DLL'
+version = ''
+linker = ''
+date = ''
+code_bytes = 622592
+uses = []
+notices = []
+compiler = 'msvc-6.0-8168'
+tables = 'targets/vc-6.0/v6c2/tables'
+sources = 'targets/vc-6.0/v6c2/src/**/*.cpp'
+
+[[module]]
+file = 'BIN/CL.EXE'
+format = 'pe'
+kind = 'game'
+confirmed = true
+why = 'given to the scaffold'
+maker = ''
+product = ''
+description = 'CL.EXE'
+version = ''
+linker = ''
+date = ''
+code_bytes = 24576
+uses = []
+notices = []
+compiler = 'msvc-6.0-8168'
+tables = 'targets/vc-6.0/v6cl/tables'
+sources = 'targets/vc-6.0/v6cl/src/**/*.cpp'
+
+[[module]]
+file = 'BIN/C1.DLL'
+format = 'pe'
+kind = 'game'
+confirmed = true
+why = 'given to the scaffold'
+maker = ''
+product = ''
+description = 'C1.DLL'
+version = ''
+linker = ''
+date = ''
+code_bytes = 331776
+uses = []
+notices = []
+compiler = 'msvc-6.0-8168'
+tables = 'targets/vc-6.0/v6c1/tables'
+sources = 'targets/vc-6.0/v6c1/src/**/*.cpp'
+
+[[module]]
+file = 'BIN/C1XX.DLL'
+format = 'pe'
+kind = 'game'
+confirmed = true
+why = 'given to the scaffold'
+maker = ''
+product = ''
+description = 'C1XX.DLL'
+version = ''
+linker = ''
+date = ''
+code_bytes = 765952
+uses = []
+notices = []
+compiler = 'msvc-6.0-8168'
+tables = 'targets/vc-6.0/v6c1xx/tables'
+sources = 'targets/vc-6.0/v6c1xx/src/**/*.cpp'
