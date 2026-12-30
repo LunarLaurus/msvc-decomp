@@ -1,0 +1,32 @@
+// 0x1041c850 OPEN flags=/O2 size=59
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks (patches/reddington/0007).
+struct S1;
+struct S2;
+struct S1 { S2 *f0; int f4; int fn_10406c22(void); };
+struct S2 { char f0; char f1; short unk2; int f4; int unk8; int unkc; int f10; };
+extern int g_104d2478;
+extern int g_104e4550;
+
+S2 *fn_1041c850(int a, int b)
+{
+    int v0;
+    int v1;
+    S1 *v2;
+    S2 *v3;
+    S2 *v4;
+
+    v0 = g_104d2478;
+    v1 = v0 << 5;
+    v2 = (S1 *)(v1 + ((int)((int)&g_104e4550)));
+    v3 = v2->f0;
+    v4 = (S2 *)((char *)v3 + 24);
+    v2->f0 = v4;
+    if ((unsigned int)(int)v4 > (unsigned int)v2->f4) {
+        v2->fn_10406c22();
+    }
+    v3->f10 = a;
+    v3->f1 = 4;
+    v3->f0 = -0x64;
+    v3->f4 = b;
+    return v3;
+}
