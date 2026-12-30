@@ -1,0 +1,125 @@
+// 0x0043f21f OPEN flags=/O2 /Gr /Ow size=117
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
+struct c2_alias_sym_info;
+struct c2_bitset;
+struct c2_bitvec;
+struct c2_block;
+struct c2_cond_cell;
+struct c2_copy_link;
+struct c2_cse_expr;
+union c2_eh_op;
+struct c2_eh_op_construct;
+struct c2_eh_op_region;
+struct c2_eh_op_region_end;
+struct c2_eh_op_state_store;
+struct c2_eh_op_try;
+struct c2_eh_tuple_cell;
+struct c2_fe_symbol;
+union c2_fe_symbol_u32;
+union c2_fe_symbol_u3e;
+union c2_fe_symbol_u44;
+union c2_fe_symbol_u4a;
+struct c2_fe_symbol_u4a_function;
+struct c2_fe_symbol_u4a_section;
+struct c2_function;
+struct c2_incr_function_record;
+struct c2_init;
+struct c2_init_address;
+struct c2_init_bit_pair;
+struct c2_init_data;
+union c2_init_data_u04;
+struct c2_init_header;
+union c2_init_u08;
+union c2_init_u18;
+struct c2_list_cell;
+struct c2_live_range;
+union c2_live_range_u14;
+union c2_live_range_u38;
+struct c2_node;
+struct c2_operand;
+union c2_operand_u18;
+struct c2_ra_candidate;
+struct c2_register_preference;
+struct c2_seh_symbol_cell;
+struct c2_seh_try_scope;
+struct c2_switch_case;
+struct c2_symbol;
+struct c2_symbol_cell;
+union c2_symbol_u18;
+union c2_symbol_u28;
+union c2_symbol_u30;
+struct c2_symbol_u30_globopt;
+struct c2_symbol_u30_sizeopt;
+union c2_symbol_u34;
+union c2_symbol_u38;
+struct c2_tuple;
+union c2_tuple_u14;
+union c2_tuple_u20;
+struct c2_tuple_u20_intrinsic;
+union c2_tuple_u24;
+struct c2_tuple_u24_call;
+union c2_tuple_u14 { void *arg; c2_list_cell *scope_locals; c2_block *block; c2_function *fn; c2_symbol *expr; c2_bitset *regs; };
+struct c2_tuple_u20_intrinsic { unsigned short id; unsigned short arg; };
+struct c2_cond_cell { c2_cond_cell *next; unsigned int op; unsigned char kind; unsigned char flags; unsigned short type; unsigned int cc; };
+struct c2_seh_try_scope { c2_seh_try_scope *next; unsigned int kind; unsigned int marker_op; int level; int nesting; int enclosing_level; int parent_level; c2_fe_symbol *handler_label; c2_fe_symbol *finally_resume_label; c2_fe_symbol *filter_label; c2_fe_symbol *continuation_label; c2_fe_symbol *body_end_label; c2_tuple *begin_tuple; c2_seh_symbol_cell **written_symbols; unsigned int flags; c2_fe_symbol *exception_info_local; unsigned int info_use; c2_eh_tuple_cell *finally_calls; c2_tuple *finally_ret; };
+union c2_tuple_u20 { unsigned char cc; c2_tuple_u20_intrinsic intrinsic; c2_cond_cell *cond_cells; c2_tuple *default_label; c2_eh_op *eh_op; c2_eh_op_construct *eh_construct; c2_eh_op_region *eh_region; c2_eh_op_region_end *eh_region_end; c2_eh_op_try *eh_try; c2_eh_op_state_store *eh_state_store; c2_seh_try_scope *seh_scope; c2_tuple *tuples; unsigned int visit_stamp; };
+struct c2_tuple_u24_call { unsigned char conv; unsigned char x25; unsigned short x87_pops; };
+struct c2_switch_case { c2_switch_case *next; unsigned int op; unsigned char kind; unsigned char flags; unsigned short type; int lo; int hi; c2_tuple *label; c2_tuple *owner; };
+union c2_tuple_u24 { c2_tuple_u24_call call; c2_switch_case *cases; unsigned short intrinsic_flag; };
+struct c2_tuple { c2_tuple *next; unsigned int op; unsigned char kind; unsigned char flags; unsigned short type; c2_tuple *prev; unsigned short line; unsigned char flags12; unsigned char flags13; c2_tuple_u14 u14; c2_operand *src; c2_operand *dst; c2_tuple_u20 u20; c2_tuple_u24 u24; unsigned int switch_flags; };
+struct c2_init_header { c2_init *list_next; int offset; unsigned int sym_id; int placed; };
+union c2_init_data_u04 { unsigned int value; unsigned __int64 value64; unsigned char inline_bytes[12]; unsigned char *bytes; };
+struct c2_init_data { unsigned short value_kind; unsigned short size; c2_init_data_u04 u04; };
+struct c2_init_address { unsigned int target_id; int addend; unsigned char size; unsigned char pad_09[7]; };
+union c2_init_u08 { c2_init_header header; c2_init_data data; c2_init_address address; unsigned char align; unsigned int zero_count; };
+union c2_init_u18 { c2_fe_symbol *sym; int repeat; c2_init_bit_pair *pairs; };
+struct c2_init { unsigned int kind; c2_init *next; c2_init_u08 u08; c2_init_u18 u18; };
+union c2_fe_symbol_u32 { c2_tuple *label_tuple; c2_init *inits; c2_fe_symbol *next_section; };
+union c2_fe_symbol_u3e { unsigned int label_flags; unsigned int section_align; c2_fe_symbol *alias_base; unsigned short alias_class; };
+union c2_fe_symbol_u44 { unsigned char section_class; unsigned short length; };
+struct c2_fe_symbol_u4a_function { unsigned char cor_type; c2_fe_symbol *x4b; unsigned int exp_offset; };
+struct c2_fe_symbol_u4a_section { c2_fe_symbol *comdat_base; unsigned int section_number; unsigned char comdat_kind; };
+union c2_fe_symbol_u4a { c2_fe_symbol_u4a_function function; c2_fe_symbol_u4a_section section; };
+struct c2_fe_symbol { c2_fe_symbol *next; unsigned char cls; unsigned char x05; unsigned char x06; unsigned char x07; c2_symbol *storage_sym; int offset; unsigned int size; unsigned int attrs; char *name; unsigned int coff_symbol; c2_fe_symbol *last_referrer; unsigned int section_id; unsigned int id; unsigned int cv_type_index; char role; unsigned char flags31; c2_fe_symbol_u32 u32; unsigned int storage; int refcount; c2_fe_symbol_u3e u3e; unsigned char level; unsigned char combine; c2_fe_symbol_u44 u44; unsigned int coff_section; c2_fe_symbol_u4a u4a; unsigned int sym_offset; c2_incr_function_record *incr; unsigned int frame_size; unsigned int code_size; unsigned int dbg_start; unsigned int dbg_end; short formal_count; unsigned short inline_size; c2_fe_symbol *next_function; unsigned int fn_flags; unsigned int x77; };
+struct c2_cse_expr { c2_cse_expr *next; unsigned int op; unsigned short type; unsigned short x0a; c2_operand *operands; c2_symbol *sym; };
+union c2_symbol_u18 { c2_cse_expr *expr; c2_function *inline_callee; };
+union c2_symbol_u28 { c2_symbol *free_next; int frame_home; c2_operand *const_operand; unsigned short hw_reg; };
+struct c2_symbol_cell { c2_symbol_cell *next; c2_symbol *sym; };
+struct c2_symbol_u30_globopt { unsigned char live; unsigned char killed; unsigned short marks; };
+struct c2_symbol_u30_sizeopt { unsigned char x30; unsigned char known_zero_bits; unsigned char width_facts; unsigned char x33; };
+union c2_symbol_u30 { c2_symbol *order_prev; c2_ra_candidate *ra; c2_alias_sym_info *alias_info; c2_symbol_cell *members; unsigned int local_number; c2_symbol_u30_globopt globopt; c2_symbol_u30_sizeopt sizeopt; };
+union c2_symbol_u34 { int refs; c2_copy_link *source_links; c2_operand *lcse_values; c2_bitvec *class_syms; c2_symbol *parent; };
+union c2_symbol_u38 { int index; c2_copy_link *copy_links; };
+struct c2_symbol { c2_fe_symbol *fe; unsigned char cls; unsigned char flags5; unsigned char flags6; unsigned char flags7; c2_symbol *storage; c2_symbol *part_next; unsigned short type; unsigned short x12; c2_tuple *def; c2_symbol_u18 u18; unsigned int id; int size; int offset; c2_symbol_u28 u28; c2_symbol *order_next; c2_symbol_u30 u30; c2_symbol_u34 u34; c2_symbol_u38 u38; c2_symbol_cell *copy_equivs; c2_bitset *dependents; c2_bitset *kills; unsigned int visit_stamp; c2_list_cell *defs; c2_list_cell *uses; };
+union c2_live_range_u14 { c2_live_range *queue_next; c2_tuple *last_use; };
+struct c2_register_preference { c2_register_preference *next; c2_symbol *reg; int count; };
+union c2_live_range_u38 { c2_tuple *def; c2_list_cell *x87_defs; };
+struct c2_live_range { c2_symbol *sym; unsigned char kind; unsigned char flags5; unsigned char flags6; unsigned char flags7; c2_live_range *self; int priority; c2_symbol *colour; c2_live_range_u14 u14; c2_live_range *queue_prev; unsigned int id; c2_bitset *allowed; int refcount; c2_block *first_block; c2_live_range *hash_next; c2_block *last_block; c2_register_preference *prefs; c2_live_range_u38 u38; int weight; unsigned int tie; };
+union c2_operand_u18 { c2_symbol *reg; c2_live_range *range; unsigned int lo; c2_operand *children; };
+struct c2_operand { c2_operand *next; unsigned int op; unsigned char kind; unsigned char flags9; unsigned short type; unsigned int rank; unsigned char flags; unsigned char flags11; unsigned short x12; c2_symbol *sym; c2_operand_u18 u18; unsigned int tag; c2_symbol *base_sym; int disp; c2_operand *base; c2_operand *index; };
+struct c2_node { c2_node *next; unsigned int op; unsigned char kind; unsigned char flags; unsigned short type; unsigned int rank_or_prev; };
+c2_node *__fastcall fn_004015d6(c2_node *);
+c2_operand *__fastcall fn_004180c9(c2_operand *, c2_symbol *);
+unsigned int __fastcall fn_00407858(c2_operand *);
+unsigned int __fastcall fn_00402713(c2_tuple *, c2_operand *);
+
+c2_operand *__fastcall fn_0043f21f(c2_tuple *t, c2_operand *op, int *reg)
+{
+    c2_operand *v0;
+    c2_operand *pcVar4 = (c2_operand *)0x0;
+    c2_operand *list;
+
+    if (op->kind != '\x01') {
+        return (c2_operand *)0x0;
+    }
+    *reg = 0;
+    if ((op->sym->cls == '\x03') && (op->sym->def != (c2_tuple *)0x0) && (fn_00407858(op) != 0)) {
+        *reg = (int)op->u18.reg;
+        v0 = fn_004180c9(list = t->dst, op->u18.reg);
+        if ((v0 != (c2_operand *)0x0) && (v0 != list)) {
+            pcVar4 = (c2_operand *)fn_004015d6((c2_node *)v0);
+            fn_00402713(t, v0);
+        }
+    }
+    return pcVar4;
+}
