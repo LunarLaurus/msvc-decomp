@@ -1,17 +1,13 @@
-// 0x004200d1 OPEN flags=/O2 /Gr /Ow size=36
-// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
-typedef struct S1 S1;
-typedef struct S2 S2;
-struct S1 { unsigned char f0; };
-struct S2 { S1 *f0; int f4; };
-extern S2 *g_00490b80;
-extern "C" __declspec(dllimport) int __cdecl _filbuf(S2 *);
+// 0x004200d1 MATCH flags=/O2 /Oy /G5 /Ow /Gy size=36
+struct OWL_FILE {
+    unsigned char *ptr;
+    int cnt;
+};
 
-int fn_004200d1(void)
+extern OWL_FILE *g_00490b80;
+extern int (__cdecl *fn_0048d10c)(OWL_FILE *fp);
+
+int __fastcall ReadCharE274(void)
 {
-    S2 *v0;
-    int v2;
-
-    v0->f4 = v2 = (v0 = g_00490b80)->f4 - 1;
-    return v2 < 0 ? _filbuf(v0) : v0->f0++->f0;
+    return (--g_00490b80->cnt >= 0) ? (int)(*g_00490b80->ptr++) : fn_0048d10c(g_00490b80);
 }
