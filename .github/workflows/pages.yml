@@ -43,8 +43,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
       - name: Get Reddington
         env:
-          VERSION: v0.114.0
-          SHA256: 1fd4c650e1b3559cc94919d6ee7e3a7ef9f67946d3c45ea424119c57b705dafc
+          VERSION: v0.127.1
+          SHA256: 2208a501adc4852d50bee5a2b0dd933a75c53f2b2c708c6c28cc845392411f64
         run: |
           curl -fsSL --retry 3 -o "$RUNNER_TEMP/reddington" \
             "https://github.com/LunarLaurus/reddington/releases/download/$VERSION/reddington-$VERSION-linux-amd64"

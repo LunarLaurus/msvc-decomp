@@ -45,17 +45,22 @@ choice and not yours.
 | start a project's folder | `scaffold` |
 | list the functions of a program and name what they call | `map` |
 | name library functions, which nobody needs to write | `libmatch`, or `libmap` for a 16-bit program |
-| see a game's modules | `survey` |
+| see a program's modules | `survey` |
+| say which compiler release a program was built with, from signature stores | `identify` |
 | see what is left, by shape | `census` |
 | write or check the list of open functions | `open` |
 | read a Borland type descriptor | `typeinfo` |
+| work out the layout of each C++ class of a Visual C++ program, and write its header | `classes` |
 | write or check the symbol file | `symbols` |
 | read one function's disassembly | `disasm` |
 | find which compiler switches reproduce some functions | `switches` |
 | write the tables of a Borland program's classes and virtual tables | `tables` |
 | check the sources' text: no forced code, no fixed address | `lint` |
+| link a Borland program again with the matched sources and compare every byte | `relink` |
+| match the destructors of the classes the type records name | `destructors` |
 | match getters, setters, wrappers, constructors and destructors | `rounds` (`seeds` writes one round of it) |
 | match code that equals a matched function except for addresses | `twins` |
+| write assembler sources for hand-written functions of a 16-bit program | `asm16` |
 | find the matched source to learn from | `similar` |
 | write drafts from the closest matched source, then `search` them | `basedon` |
 | get a first source for any other function | `draft` |
@@ -64,6 +69,8 @@ choice and not yours.
 | gather the near misses of all searches, find the missing rewrite | `nearmiss`, then `search --shake` or `--depth` |
 | keep the best of many attempts at a function: a match, or strictly nearer than the one kept | `keep` |
 | see which open sources now match, and which come nearest | `score` |
+| try the search on every open function, or on a folder of drafts, and keep what improves | `sweep` |
+| tell a decompiler how each function is called | `shapes` |
 | see where a source's instructions differ from the target's | `diff` |
 | add the exception clean-up routines that come with matched parents | `cleanups` |
 | write a draft again with fewer gotos, doing the same | `unjump` |
