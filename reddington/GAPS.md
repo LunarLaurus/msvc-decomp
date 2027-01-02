@@ -12,16 +12,23 @@ entry. That walk is a script outside this repository, and its word is not a matc
    the blocks left `jne fn`. Case: `1078c9d4`.
 3. **A tail jump dropped because its function follows directly.** Cases: `1074032b`, which runs on into
    `10740344`; also `10702305`, `10703cd9`, `107018e6`, `1070501b`,
-   `1073b59f`, `10702b67`, `1073c10c` and `1074974c`.
+   `1073b59f`, `10702b67`, `1073c10c`, `1074974c`, `1070754b` and `107077f4`.
 4. **One block of the object that stands twice in the target**, or the reverse, such as a lone `ret`: "is the
    counterpart of code that also equals" or "is the counterpart of two places in the object".
    Cases: `1070285f`, `1070233f`, `1071f99f`, `1073b368`, `10759394`,
-   `10763185`, `1079734d`.
+   `10763185`, `1079734d`, `1070ab0a`.
 5. **Bytes inside the listed size that no branch reaches**: "is neither compared, a followed jump nor padding".
-   Cases: `1070d833`, `10713651`, `10743363`, `1078dc8d`.
+   Cases: `1070d833`, `10713651`, `10743363`, `1078dc8d`, `1072208d`,
+   `10774bbd`, `1078d62d`.
 6. **The filter and handler of `__try`, moved away from their function.** "data table referenced at ...: the pointer at
    address ... refers into the function". Cases: `107577bb`, `107578b8`.
 7. **A call that never returns, as the last instruction of a moved block.** The object goes on with the code behind the
-   call of a `__declspec(noreturn)` function, and the target has an unrelated block there. Cases: `10701193`, `10796efc`.
+   call of a `__declspec(noreturn)` function, and the target has an unrelated block there. Cases: `10701193`, `10796efc`,
+   `107572af`, `10757bf1`.
+8. **A call to a function that the symbol map does not hold.** "the fixup at address ... to
+   `?fn_10701bcd@@YIPAUTUPLE@@G_J@Z`, which the symbol map does not hold cannot be resolved". Cases: `10747c6a`,
+   `10755a75`, `10755b7b`.
+9. **Not sorted by cause yet.** Cases: `107044e1` ("the instruction at 0x10704518 differs") and `1078dcf0` ("the
+   object's code at offset 56 has no counterpart in the target"; its jump table has an unused entry, so perhaps kind 1).
 
 The causes named under 1 and 2 are read from the messages and the two codes, not from the gate's source.
