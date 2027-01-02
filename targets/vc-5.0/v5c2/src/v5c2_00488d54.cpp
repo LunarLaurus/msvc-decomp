@@ -1,20 +1,26 @@
-// 0x00488d54 OPEN flags=/O2 /Gr /Ow size=60
-// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
-typedef struct S1 S1;
-struct S1 { unsigned int f0; S1 *f4; };
-extern S1 *g_0049e6a0;
-extern S1 *g_0049e6a8;
+// 0x00488d54 MATCH flags=/O2 /Oy /G5 /Gy size=60
+#ifndef C2_9044_H
+#define C2_9044_H
 
-unsigned int fn_00488d54(int p1)
-{
-    if (g_0049e6a0->f0 != p1) {
-        if (g_0049e6a8->f0 >= p1) {
-            g_0049e6a8 = g_0049e6a0;
-        }
-        while (g_0049e6a8->f4->f0 < p1) {
-            g_0049e6a8 = g_0049e6a8->f4;
-        }
-        return g_0049e6a8->f0;
+struct C2_RANGE_ENT {
+    unsigned int key;
+    struct C2_RANGE_ENT *next;
+};
+
+#endif
+extern C2_RANGE_ENT *g_0049e6a8;
+extern C2_RANGE_ENT *g_0049e6a0;
+
+unsigned int __fastcall FindCachedFloorU32(unsigned int key) {
+    unsigned int k = g_0049e6a0->key;
+    if (k == key) {
+        return k - 1;
     }
-    return g_0049e6a0->f0 - 1;
+    if (g_0049e6a8->key >= key) {
+        g_0049e6a8 = g_0049e6a0;
+    }
+    while (g_0049e6a8->next->key < key) {
+        g_0049e6a8 = g_0049e6a8->next;
+    }
+    return g_0049e6a8->key;
 }

@@ -1,1 +1,480 @@
 # Names that no address spells, and where C2.DLL has them. Names and addresses only: no bytes.
+
+# The run-time helper the compiler calls by itself to shift an unsigned __int64 right.
+
+[[symbol]]
+name = "__aullshr"
+address = "0x1070292d"
+
+# The same for a shift to the left.
+
+[[symbol]]
+name = "__allshl"
+address = "0x10701c5c"
+
+# The same for a signed shift to the right.
+
+[[symbol]]
+name = "__allshr"
+address = "0x10701c7a"
+
+# The gate does not read the address out of this decorated name, which has an __int64 parameter ("_J").
+
+[[symbol]]
+name = "?fn_10701bcd@@YIPAUTUPLE@@G_J@Z"
+address = "0x10701bcd"
+
+# String and floating constants: the address that the code of C2.DLL itself uses where the source names the constant,
+# and where C2.DLL has the same value.
+
+[[symbol]]
+name = "??_C@_0CE@FAHN@E?3?28168?2vc98?2p2?2src?2P2?2x86?2MDmis@"
+address = "0x107a59f8"
+
+[[symbol]]
+name = "??_C@_02GIEM@?0?5?$AA@"
+address = "0x107a6d32"
+
+[[symbol]]
+name = "??_C@_03IMDO@?$CFs?3?$AA@"
+address = "0x107a6d80"
+
+[[symbol]]
+name = "??_C@_07CILF@?$CFs?5PTR?5?$AA@"
+address = "0x107a6d84"
+
+[[symbol]]
+name = "__real@8@3ffe8000000000000000"
+address = "0x107a8d68"
+
+[[symbol]]
+name = "??_C@_0BO@JKGH@E?3?28168?2vc98?2p2?2src?2P2?2misc?4c?$AA@"
+address = "0x107a903c"
+
+[[symbol]]
+name = "??_C@_0CC@GPFP@E?3?28168?2vc98?2p2?2src?2P2?2coffemit?4@"
+address = "0x107a90e0"
+
+[[symbol]]
+name = "??_C@_0CC@DLCJ@E?3?28168?2vc98?2p2?2src?2P2?2p2symtab?4@"
+address = "0x107a9110"
+
+[[symbol]]
+name = "??_C@_0BP@HPJA@E?3?28168?2vc98?2p2?2src?2P2?2color?4c?$AA@"
+address = "0x107a97cc"
+
+[[symbol]]
+name = "??_C@_04OBKB@?$CF02x?$AA@"
+address = "0x107a6df0"
+
+[[symbol]]
+name = "??_C@_05DIGL@?$CF05lx?$AA@"
+address = "0x107a6df8"
+
+[[symbol]]
+name = "??_C@_01FCOA@?5?$AA@"
+address = "0x107a6dee"
+
+[[symbol]]
+name = "??_C@_0BO@BNON@E?3?28168?2vc98?2p2?2src?2P2?2emit?4c?$AA@"
+address = "0x107a8f44"
+
+[[symbol]]
+name = "??_C@_01LLF@w?$AA@"
+address = "0x107a6dd4"
+
+[[symbol]]
+name = "??_C@_0O@OBDP@?1be?1pi?1mod?1?$CFs?$AA@"
+address = "0x107a9a2c"
+
+[[symbol]]
+name = "??_C@_05IPJG@?$CFs?3?$CFs?$AA@"
+address = "0x107a960c"
+
+[[symbol]]
+name = "??_C@_05NBJ@EXTRN?$AA@"
+address = "0x107a9614"
+
+[[symbol]]
+name = "??_C@_04NLIO@NEAR?$AA@"
+address = "0x107a961c"
+
+[[symbol]]
+name = "??_C@_05DLGA@DWORD?$AA@"
+address = "0x107a977c"
+
+[[symbol]]
+name = "??_C@_04LCKB@WORD?$AA@"
+address = "0x107a9784"
+
+[[symbol]]
+name = "??_C@_04EHOP@BYTE?$AA@"
+address = "0x107a978c"
+
+[[symbol]]
+name = "??_C@_04DEBG@PARA?$AA@"
+address = "0x107a9794"
+
+[[symbol]]
+name = "??_C@_0CC@CLBJ@E?3?28168?2vc98?2p2?2src?2Common?2ioin?4@"
+address = "0x107a998c"
+
+[[symbol]]
+name = "??_C@_0M@CCKJ@__cor_?$CFs_?$CFX?$AA@"
+address = "0x107a913c"
+
+[[symbol]]
+name = "??_C@_02DILL@?$CFs?$AA@"
+address = "0x107a6d70"
+
+[[symbol]]
+name = "??_C@_0BO@JAMM@E?3?28168?2vc98?2p2?2src?2P2?2list?4c?$AA@"
+address = "0x107a9654"
+
+[[symbol]]
+name = "??_C@_04PGII@0?$CFxH?$AA@"
+address = "0x107a9690"
+
+[[symbol]]
+name = "??_C@_01KMMP@?$CJ?$AA@"
+address = "0x107a96c2"
+
+[[symbol]]
+name = "??_C@_08ODFD@?$CFld?5DUP?$CI?$AA@"
+address = "0x107a96d8"
+
+[[symbol]]
+name = "??_C@_0M@FLL@?$CF08lx?$CF08lxH?$AA@"
+address = "0x107a96e4"
+
+[[symbol]]
+name = "??_C@_05FCEF@0?$CFlxH?$AA@"
+address = "0x107a96f0"
+
+[[symbol]]
+name = "??_C@_06FFKE@0?$CF01xH?$AA@"
+address = "0x107a96f8"
+
+[[symbol]]
+name = "??_C@_04MMMP@FLAT?$AA@"
+address = "0x107a5754"
+
+[[symbol]]
+name = "??_C@_06LEOL@endif?6?$AA@"
+address = "0x107a6c64"
+
+[[symbol]]
+name = "??_C@_0CA@JEJK@?7ASSUME?7CS?3?5?$CFs?0?5DS?3?5?$CFs?0?5SS?3?5?$CFs?6?$AA@"
+address = "0x107a6c6c"
+
+[[symbol]]
+name = "??_C@_03HKGO@?5?$CFs?$AA@"
+address = "0x107a6c8c"
+
+[[symbol]]
+name = "??_C@_01KMAE@?0?$AA@"
+address = "0x107a6c90"
+
+[[symbol]]
+name = "??_C@_08LBLD@?$CFs?7GROUP?$AA@"
+address = "0x107a6c94"
+
+[[symbol]]
+name = "??_C@_0CE@INLA@E?3?28168?2vc98?2p2?2src?2P2?2x86?2mdlis@"
+address = "0x107a6ca0"
+
+[[symbol]]
+name = "??_C@_0CF@BPBM@if?5?$EAVersion?5gt?5510?6?4model?5FLAT?6e@"
+address = "0x107a6cc4"
+
+[[symbol]]
+name = "??_C@_0BE@BFNJ@include?5listing?4inc?$AA@"
+address = "0x107a6cec"
+
+[[symbol]]
+name = "??_C@_0BB@MML@?7TITLE?7?$CFs?6?7?4386P?$AA@"
+address = "0x107a6d00"
+
+[[symbol]]
+name = "??_C@_05MJOH@CONST?$AA@"
+address = "0x107a012c"
+
+[[symbol]]
+name = "??_C@_09HLKI@$$SYMBOLS?$AA@"
+address = "0x107a0134"
+
+[[symbol]]
+name = "??_C@_03CJHN@BSS?$AA@"
+address = "0x107a0450"
+
+[[symbol]]
+name = "??_C@_04IDIA@DATA?$AA@"
+address = "0x107a0454"
+
+[[symbol]]
+name = "??_C@_04MFAJ@CODE?$AA@"
+address = "0x107a045c"
+
+[[symbol]]
+name = "??_C@_03FKMI@TLS?$AA@"
+address = "0x107a5720"
+
+[[symbol]]
+name = "??_C@_07LOPI@$$TYPES?$AA@"
+address = "0x107a5724"
+
+[[symbol]]
+name = "??_C@_06IKJE@DEBTYP?$AA@"
+address = "0x107a572c"
+
+[[symbol]]
+name = "??_C@_06MJPG@DEBSYM?$AA@"
+address = "0x107a5734"
+
+[[symbol]]
+name = "??_C@_01PGLG@j?$AA@"
+address = "0x107a6d74"
+
+[[symbol]]
+name = "??_C@_04NJIP@npad?$AA@"
+address = "0x107a6d78"
+
+[[symbol]]
+name = "??_C@_0CG@MIJL@E?3?28168?2vc98?2p2?2src?2Common?2getfl@"
+address = "0x107a9a04"
+
+[[symbol]]
+name = "??_C@_02JKAF@rb?$AA@"
+address = "0x107a044c"
+
+[[symbol]]
+name = "??_C@_01BJG@?6?$AA@"
+address = "0x107a326a"
+
+[[symbol]]
+name = "??_C@_07KIGG@?5?$CFc?$CFd?3?5?$AA@"
+address = "0x107a99d4"
+
+[[symbol]]
+name = "??_C@_0L@MLKP@?$CFs?$CI?$CFld?$CJ?5?3?5?$AA@"
+address = "0x107a99dc"
+
+[[symbol]]
+name = "??_C@_0CA@LMIC@E?3?28168?2vc98?2p2?2src?2P2?2reader?4c?$AA@"
+address = "0x107a9148"
+
+[[symbol]]
+name = "??_C@_02JBAL@P1?$AA@"
+address = "0x107a9132"
+
+[[symbol]]
+name = "??_C@_02GOLC@P2?$AA@"
+address = "0x107a9136"
+
+[[symbol]]
+name = "??_C@_02OB@DB?$AA@"
+address = "0x107a6d56"
+
+[[symbol]]
+name = "??_C@_03LECP@DB?7?$AA@"
+address = "0x107a9698"
+
+[[symbol]]
+name = "??_C@_02JBML@?$CFc?$AA@"
+address = "0x107ae030"
+
+[[symbol]]
+name = "??_C@_0CC@JMLB@E?3?28168?2vc98?2p2?2src?2P2?2optimize?4@"
+address = "0x107a98b4"
+
+[[symbol]]
+name = "??_C@_0CA@ONKG@E?3?28168?2vc98?2p2?2src?2P2?2factor?4c?$AA@"
+address = "0x107a98d8"
+
+[[symbol]]
+name = "??_C@_07CLKB@restore?$AA@"
+address = "0x107a0a1c"
+
+[[symbol]]
+name = "??_C@_04MEDD@save?$AA@"
+address = "0x107a0a24"
+
+[[symbol]]
+name = "??_C@_02FGOD@DT?$AA@"
+address = "0x107a6d46"
+
+[[symbol]]
+name = "??_C@_02FGCI@DQ?$AA@"
+address = "0x107a6d4a"
+
+[[symbol]]
+name = "??_C@_02PPJD@DD?$AA@"
+address = "0x107a6d4e"
+
+[[symbol]]
+name = "??_C@_04MDEH@?$DL?5?$CFg?$AA@"
+address = "0x107a969c"
+
+[[symbol]]
+name = "??_C@_07OIIC@0?$CF?48lxr?$AA@"
+address = "0x107a96a4"
+
+[[symbol]]
+name = "??_C@_0N@PNFP@0?$CF?48lx?$CF?48lxr?$AA@"
+address = "0x107a96ac"
+
+[[symbol]]
+name = "??_C@_05PCPP@?$DL?5?$CFLg?$AA@"
+address = "0x107a96bc"
+
+[[symbol]]
+name = "??_C@_0BB@OBDL@0?$CF?48lx?$CF?48lx?$CF?44xr?$AA@"
+address = "0x107a96c4"
+
+[[symbol]]
+name = "??_C@_0BM@IKHL@E?3?28168?2vc98?2p2?2src?2P2?2fg?4c?$AA@"
+address = "0x107a9174"
+
+[[symbol]]
+name = "??_C@_04GCDK@?$CFs?0?5?$AA@"
+address = "0x107a6d5c"
+
+[[symbol]]
+name = "??_C@_06MIJF@SHORT?5?$AA@"
+address = "0x107a6d64"
+
+[[symbol]]
+name = "??_C@_02MECO@?$CFd?$AA@"
+address = "0x107a6d6c"
+
+[[symbol]]
+name = "??_C@_01PKAG@?3?$AA@"
+address = "0x107a95dc"
+
+[[symbol]]
+name = "??_C@_0L@PKJP@?$DL?5Line?5?$CFld?$AA@"
+address = "0x107a95e0"
+
+[[symbol]]
+name = "??_C@_0CC@IHIK@E?3?28168?2vc98?2p2?2src?2P2?2globlopt?4@"
+address = "0x107a9830"
+
+[[symbol]]
+name = "??_C@_08BDPO@?4drectve?$AA@"
+address = "0x107a038c"
+
+[[symbol]]
+name = "??_C@_05HCME@?4text?$AA@"
+address = "0x107a0398"
+
+[[symbol]]
+name = "??_C@_07BGIM@?4text$x?$AA@"
+address = "0x107a03a0"
+
+[[symbol]]
+name = "??_C@_08BHOL@?4xdata$x?$AA@"
+address = "0x107a03a8"
+
+[[symbol]]
+name = "??_C@_08CAKE@?4debug$T?$AA@"
+address = "0x107a03b4"
+
+[[symbol]]
+name = "??_C@_08IKPI@?4debug$P?$AA@"
+address = "0x107a03c0"
+
+[[symbol]]
+name = "??_C@_08HFEB@?4debug$S?$AA@"
+address = "0x107a03cc"
+
+[[symbol]]
+name = "??_C@_04LDCE@?4bss?$AA@"
+address = "0x107a03d8"
+
+[[symbol]]
+name = "??_C@_05CJPK@?4data?$AA@"
+address = "0x107a03e0"
+
+[[symbol]]
+name = "??_C@_06MGKN@?4const?$AA@"
+address = "0x107a03e8"
+
+[[symbol]]
+name = "??_C@_06IGOB@?4xdata?$AA@"
+address = "0x107a03f0"
+
+[[symbol]]
+name = "??_C@_06MHIB@?4rdata?$AA@"
+address = "0x107a03f8"
+
+[[symbol]]
+name = "??_C@_05DCHM@?4tls$?$AA@"
+address = "0x107a90ac"
+
+[[symbol]]
+name = "??_C@_0BO@PMCD@E?3?28168?2vc98?2p2?2src?2P2?2sdsu?4c?$AA@"
+address = "0x107a9424"
+
+[[symbol]]
+name = "??_C@_0CC@IENK@E?3?28168?2vc98?2p2?2src?2P2?2ehexcept?4@"
+address = "0x107a9494"
+
+[[symbol]]
+name = "??_C@_0BG@CMM@__unwindfunclet$?$CFs$?$CFd?$AA@"
+address = "0x107a94b8"
+
+[[symbol]]
+name = "??_C@_08EEIL@OLDNAMES?$AA@"
+address = "0x107a575c"
+
+[[symbol]]
+name = "??_C@_0BA@MJPC@?9incremental?3no?$AA@"
+address = "0x107a8f18"
+
+[[symbol]]
+name = "??_C@_0BB@NODP@?9editandcontinue?$AA@"
+address = "0x107a8f28"
+
+[[symbol]]
+name = "??_C@_06DHOF@DGROUP?$AA@"
+address = "0x107a8f3c"
+
+[[symbol]]
+name = "??_C@_06LJIL@__imp_?$AA@"
+address = "0x107a047c"
+
+[[symbol]]
+name = "??_C@_0BO@HFAO@E?3?28168?2vc98?2p2?2src?2P2?2coff?4c?$AA@"
+address = "0x107a908c"
+
+[[symbol]]
+name = "??_C@_05IGEK@?4file?$AA@"
+address = "0x107a0484"
+
+[[symbol]]
+name = "??_C@_0CB@FEDE@E?3?28168?2vc98?2p2?2src?2P2?2getattr?4c@"
+address = "0x107a9000"
+
+[[symbol]]
+name = "??_C@_08MIDI@$unused$?$AA@"
+address = "0x107a9104"
+
+[[symbol]]
+name = "??_C@_0BB@PGCL@__catchsym$?$CFs$?$CFd?$AA@"
+address = "0x107a94f0"
+
+[[symbol]]
+name = "??_C@_0BD@OHNG@__tryblocktable$?$CFs?$AA@"
+address = "0x107a9504"
+
+[[symbol]]
+name = "??_C@_0BB@FPMM@__unwindtable$?$CFs?$AA@"
+address = "0x107a9518"
+
+[[symbol]]
+name = "??_C@_0L@GJMJ@Pch?5sym?5il?$AA@"
+address = "0x107a0464"
+
+[[symbol]]
+name = "??_C@_0L@CBIF@Pch?5exp?5il?$AA@"
+address = "0x107a0470"
