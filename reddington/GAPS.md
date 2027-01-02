@@ -13,7 +13,8 @@ entry. That walk is a script outside this repository, and its word is not a matc
    the blocks left `jne fn`. Case: `1078c9d4`.
 3. **A tail jump dropped because its function follows directly.** Cases: `1074032b`, which runs on into
    `10740344`; also `10702305`, `10703cd9`, `107018e6`, `1070501b`,
-   `1073b59f`, `10702b67`, `1073c10c`, `1074974c`, `1070754b` and `107077f4`.
+   `1073b59f`, `10702b67`, `1073c10c`, `1074974c`, `1070754b` and `107077f4`. Also `10701e85` and
+   `10701b62`: "the instruction at 0x... differs", and the address is that of the next function.
 4. **One block of the object that stands twice in the target**, or the reverse, such as a lone `ret`: "is the
    counterpart of code that also equals" or "is the counterpart of two places in the object".
    Cases: `1070285f`, `1070233f`, `1071f99f`, `1073b368`, `10759394`,
@@ -35,6 +36,10 @@ entry. That walk is a script outside this repository, and its word is not a matc
    object's code at offset 56 has no counterpart in the target"; its jump table has an unused entry, so perhaps kind 1).
    Also `1070791f`, `1071c5b3` and `1078c6a3` ("the instruction at ... differs"), and `10757d4b` ("the fixup at
    0x107835a4 to ... has another value in the target").
+   "the instruction at ... differs": `1070a7d4`, `1071732f`, `10730155`, `1073d20d`, `10705c8b`, `10757cce`, `10739d64`. "the object's code
+   at offset ... has no counterpart in the target": `10722bca`, `1074c211`, `107307a9`, `1074272d`. Counterpart of two
+   places or of other code: `10758a3e`, `1070d089`. `10733134`: "the jump table used at 0x1073314a cannot be compared".
+   `10705ad8`: the symbol map does not hold `__aullrem` under that name.
    Also `10708e3e` ("the instruction at 0x10708fb6 is the counterpart of code that also...") and `1072e2b1` ("the instruction at 0x1072e525 is the counterpart of two places in the object").
 
 The causes named under 1 and 2 are read from the messages and the two codes, not from the gate's source.
