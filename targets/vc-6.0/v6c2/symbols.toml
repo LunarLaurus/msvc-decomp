@@ -458,3 +458,15 @@ address = "0x107a9000"
 [[symbol]]
 name = "??_C@_08MIDI@$unused$?$AA@"
 address = "0x107a9104"
+
+[[symbol]]
+name = "??_C@_0BB@PGCL@__catchsym$?$CFs$?$CFd?$AA@"
+address = "0x107a94f0"
+
+[[symbol]]
+name = "??_C@_0BD@OHNG@__tryblocktable$?$CFs?$AA@"
+address = "0x107a9504"
+
+[[symbol]]
+name = "??_C@_0BB@FPMM@__unwindtable$?$CFs?$AA@"
+address = "0x107a9518"
