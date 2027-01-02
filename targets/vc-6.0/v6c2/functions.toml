@@ -1706,6 +1706,14 @@ flags = "/O2 /Gr /Ow"
 symbol = "fn_107445c5"
 
 [[function]]
+name = "v6c2_10744749"
+source = "targets/vc-6.0/v6c2/src/v6c2_10744749.cpp"
+address = "0x10744749"
+size = 89
+flags = "/O2 /Gr /Oa"
+symbol = "fn_10744749"
+
+[[function]]
 name = "v6c2_10744928"
 source = "targets/vc-6.0/v6c2/src/v6c2_10744928.cpp"
 address = "0x10744928"
