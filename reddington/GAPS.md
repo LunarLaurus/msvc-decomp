@@ -10,7 +10,8 @@ entry. That walk is a script outside this repository, and its word is not a matc
    Cases: `10702677`, `1070d368`, `10730701`, `107633a3`.
 2. **A tail jump joined with the branch before it.** The object has `je L; jmp fn`; in the target the tool that moved
    the blocks left `jne fn`. Case: `1078c9d4`.
-3. **A tail jump dropped because its function follows directly.** Case: `1074032b`, which runs on into `10740344`.
+3. **A tail jump dropped because its function follows directly.** Cases: `1074032b`, which runs on into
+   `10740344`; also `10702305`, `10703cd9` and `107018e6`.
 4. **One block of the object that stands twice in the target**, or the reverse, such as a lone `ret`: "is the
    counterpart of code that also equals" or "is the counterpart of two places in the object".
    Cases: `1070285f`, `1071f99f`, `1073b368`, `10759394`, `10763185`.
