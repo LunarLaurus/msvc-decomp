@@ -322,3 +322,15 @@ address = "0x107a96c4"
 [[symbol]]
 name = "??_C@_0BM@IKHL@E?3?28168?2vc98?2p2?2src?2P2?2fg?4c?$AA@"
 address = "0x107a9174"
+
+[[symbol]]
+name = "??_C@_04GCDK@?$CFs?0?5?$AA@"
+address = "0x107a6d5c"
+
+[[symbol]]
+name = "??_C@_06MIJF@SHORT?5?$AA@"
+address = "0x107a6d64"
+
+[[symbol]]
+name = "??_C@_02MECO@?$CFd?$AA@"
+address = "0x107a6d6c"
