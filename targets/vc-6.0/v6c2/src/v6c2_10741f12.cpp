@@ -180,10 +180,9 @@ SYMBOL *fn_10741f12(SYMBOL *result)
             buffer.f14 &= ~0x2000;
         if (buffer.f36_7 == 6 || buffer.f36_7 == 7) {
             SetStorage(buffer, 1);
-            goto shared;
+            buffer.f36_11 = 1;
         } else if (buffer.f36_7 == 9) {
             SetStorage(buffer, 3);
-shared:
             buffer.f36_11 = 1;
         } else if (buffer.f36_7 == 8) {
             buffer.f36_12 = 1;
