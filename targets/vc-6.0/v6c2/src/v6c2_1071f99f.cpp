@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x1071f9c7 is the counterpart of code th...
 // DISTANCE order=34 size=35 slots=0 regs_local=0 regs_eval=0 bytes=7
+// OPEN: the program repeats 2 instructions of a shared ending that this source holds once
 // SzoInstrPropagatesHiGarbage in the debug symbols of a later release of this program.
 struct SYM { char unk0[0x31]; unsigned char f31; };
 struct Tuple { Tuple *next; int opcode; unsigned char kind; unsigned char f9; unsigned short type; int f0c; int f10; SYM *f14; Tuple *f18; Tuple *f1c; };

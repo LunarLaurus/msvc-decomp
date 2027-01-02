@@ -3,6 +3,9 @@
 Seen with `reddington x86gate regress --moved-blocks`, version 0.127.1, on C2.DLL of Visual C++ 6.0 (`v6c2`).
 In each case a separate walk of both codes, following every branch, found no differing instruction, operand or table
 entry. That walk is a script outside this repository, and its word is not a match: the sources stay `OPEN`.
+The walk compares paths. It does not see that one side repeats an ending which the other side shares, and 18 of the
+sources differ in that way. Their headers say so (`repeats ... of a shared ending`). That is a difference in the
+code and not in the placement of blocks.
 
 1. **Jump tables with unused entries.** For a `switch` whose `default` is `__assume(0)`, the compiler writes 0 for a
    value that has no `case`. The walk of the target seems to end the table at the first 0, so later entries are never

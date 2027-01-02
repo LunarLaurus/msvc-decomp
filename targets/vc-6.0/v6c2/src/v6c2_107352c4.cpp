@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x10735851 differs
 // DISTANCE order=1349 size=4695 slots=17 regs_local=0 regs_eval=0 bytes=69
+// OPEN: this source repeats 2 instructions of a shared ending that the program holds once
 // decode in the debug symbols of a later release of this program.
 #include <string.h>
 

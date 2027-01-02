@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x1074c891 is the counterpart...
 // DISTANCE order=143 size=229 slots=0 regs_local=1 regs_eval=2 bytes=207
+// OPEN: this source repeats 6 instructions of a shared ending that the program holds once
 // GoptCommonSubExpression in the debug symbols of a later release of this program.
 struct SYM { int unk0; char f4; char unk5[15]; struct TUPLE *f14; int f18; int f1c; };
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; unsigned char f9; unsigned short fa; int unkc; short unk10; char unk12; char f13; SYM *f14; TUPLE *f18; TUPLE *f1c; };

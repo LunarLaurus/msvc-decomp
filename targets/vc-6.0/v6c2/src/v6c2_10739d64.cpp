@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x107025f1 differs
 // DISTANCE order=17 size=13 slots=0 regs_local=0 regs_eval=0 bytes=57
+// OPEN: this source repeats 2 instructions of a shared ending that the program holds once
 // MdmGetLoadedImmed in the debug symbols of a later release of this program.
 struct TUPLE;
 struct SYM { int unk0[2]; int f8; };

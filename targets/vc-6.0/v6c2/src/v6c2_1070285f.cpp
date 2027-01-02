@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x107027ee is the counterpart of code that also equals 0x1...
 // DISTANCE order=21 size=72 slots=0 regs_local=0 regs_eval=0 bytes=52
+// OPEN: the program repeats 1 instruction of a shared ending that this source holds once
 // SbvFreeList in the debug symbols of a later release of this program.
 struct NODE { int unk0; NODE *next; };
 struct BV { NODE *head; unsigned char pool; char unk5[3]; unsigned count : 24; unsigned rest : 8; };

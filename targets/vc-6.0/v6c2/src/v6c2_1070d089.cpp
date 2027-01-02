@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x107929a8 is the counterpart of code that al...
 // DISTANCE order=156 size=342 slots=0 regs_local=2 regs_eval=1 bytes=62
+// OPEN: the program repeats 21 instructions of a shared ending that this source holds once
 // OptApplyFloatArith in the debug symbols of a later release of this program.
 struct TUPLE { int unk0; int f4; unsigned char f8; char unk9[11]; char *f14; };
 struct FOLD { int op; int (__cdecl *fold)(char *, char *, char *); };

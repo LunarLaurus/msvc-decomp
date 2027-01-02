@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the fixup at address 0x1074b7d1 to "__allshr", which the symbol map do...
 // DISTANCE order=120 size=46 slots=0 regs_local=2 regs_eval=0 bytes=354
+// OPEN: the program repeats 10 instructions of a shared ending that this source holds once
 // FactIsConstFactor in the debug symbols of a later release of this program.
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; int unkc[3]; union { TUPLE *f18; __int64 value; }; };
 __int64 fn_10701c03(__int64, unsigned short);

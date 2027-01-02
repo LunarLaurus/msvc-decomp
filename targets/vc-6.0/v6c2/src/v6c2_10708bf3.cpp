@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x10708d81 is the counterpart of two places in ...
 // DISTANCE order=181 size=101 slots=0 regs_local=10 regs_eval=0 bytes=465
+// OPEN: this source repeats 1 instruction of a shared ending that the program holds once
 // OptTdCanonTree in the debug symbols of a later release of this program.
 struct SYM { int unk0[5]; struct TUPLE *f14; };
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; int unkc[2]; SYM *f14; TUPLE *f18; TUPLE *f1c; int unk20[2]; TUPLE *f28; };

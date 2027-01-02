@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x10708fb6 is the counterpart of code that also...
 // DISTANCE order=168 size=327 slots=1 regs_local=3 regs_eval=0 bytes=329
+// OPEN: the program repeats 12 instructions of a shared ending that this source holds once
 // Factoring in the debug symbols of a later release of this program.
 struct TUPLE;
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; int unkc[3]; TUPLE *f18; union { int f1c; TUPLE *dst; }; unsigned char f20; };

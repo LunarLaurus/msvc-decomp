@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x107631ae is the counterpart of code that also ...
 // DISTANCE order=33 size=2 slots=0 regs_local=0 regs_eval=0 bytes=86
+// OPEN: the program repeats 5 instructions of a shared ending that this source holds once
 // LoptGetRegionConstantValue in the debug symbols of a later release of this program.
 typedef struct S1 S1;
 typedef struct S2 S2;

@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x1073b3c7 is the counterpart of two places in the o...
 // DISTANCE order=44 size=37 slots=0 regs_local=0 regs_eval=0 bytes=141
+// OPEN: this source repeats 12 instructions of a shared ending that the program holds once
 // SchmdAgiStall in the debug symbols of a later release of this program.
 struct OPND { OPND *next; int unk4; unsigned char f8; char unk9[15]; int *f18; int unk1c[3]; OPND *f28; OPND *f2c; };
 struct TUPLE { int unk0; int f4; unsigned char f8; char unk9[15]; OPND *f18; OPND *f1c; };

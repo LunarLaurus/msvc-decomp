@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x107593ad is the counterpart of code that also equals 0x107934bb
 // DISTANCE order=19 size=22 slots=0 regs_local=0 regs_eval=0 bytes=3
+// OPEN: the program repeats 1 instruction of a shared ending that this source holds once
 extern int g_107ac00c;
 extern int g_1079f210;
 extern void (*g_1079932c)();

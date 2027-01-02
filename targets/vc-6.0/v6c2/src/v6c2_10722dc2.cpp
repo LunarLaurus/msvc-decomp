@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x10722f68 is the counterpart of tw...
 // DISTANCE order=152 size=101 slots=2 regs_local=7 regs_eval=1 bytes=456
+// OPEN: this source repeats 2 instructions of a shared ending that the program holds once
 struct SET;
 struct REG;
 struct TUPLE;

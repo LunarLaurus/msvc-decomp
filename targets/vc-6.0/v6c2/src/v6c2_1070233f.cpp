@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x10702367 is the counterpart of two places in the object
 // DISTANCE order=52 size=8 slots=0 regs_local=0 regs_eval=2 bytes=109
+// OPEN: this source repeats 4 instructions of a shared ending that the program holds once
 // SbvNext in the debug symbols of a later release of this program.
 struct CHUNK { int f0; CHUNK *next; unsigned f8; };
 struct SET { CHUNK *first; };

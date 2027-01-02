@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x1079738f is the counterpart of two places in the object
 // DISTANCE order=4 size=5 slots=0 regs_local=0 regs_eval=0 bytes=78
+// OPEN: this source repeats 1 instruction of a shared ending that the program holds once
 // InitializePDB in the debug symbols of a later release of this program.
 #define _CRTIMP __declspec(dllimport)
 #include <stdio.h>

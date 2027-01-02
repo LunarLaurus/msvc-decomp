@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x1072e525 is the counterpart of two places in the object
 // DISTANCE order=195 size=139 slots=0 regs_local=6 regs_eval=6 bytes=454
+// OPEN: this source repeats 1 instruction of a shared ending that the program holds once
 // AllocateSymAliasInfoStructs in the debug symbols of a later release of this program.
 struct SET;
 struct VAR { int unk0[6]; int f18; int unk1c[8]; short unk3c; unsigned short f3e; };

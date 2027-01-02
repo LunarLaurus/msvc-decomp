@@ -2,6 +2,7 @@
 // OPEN: blocks moved after linking, and the gate does not follow them to the end:
 // the instruction at 0x10786b7c differs
 // DISTANCE order=107 size=262 slots=0 regs_local=0 regs_eval=0 bytes=24
+// OPEN: the program repeats 4 instructions of a shared ending that this source holds once
 // FgMdInstrsMatch in the debug symbols of a later release of this program.
 struct TUPLE;
 struct LINK { LINK *f0; };
