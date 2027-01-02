@@ -63,6 +63,7 @@ jobs:
           git -C "$RUNNER_TEMP/copy" -c core.autocrlf=false checkout -q FETCH_HEAD
           python3 ci/toolset.py "$RUNNER_TEMP/copy" "docs/toolsets/$name.SHA256SUMS" "$RUNNER_TEMP/compilers/$name/toolset"
       - name: Install wine
+        timeout-minutes: 10
         run: |
           sudo dpkg --add-architecture i386
           sudo apt-get update -qq
