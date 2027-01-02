@@ -358,3 +358,55 @@ address = "0x107a95e0"
 [[symbol]]
 name = "??_C@_0CC@IHIK@E?3?28168?2vc98?2p2?2src?2P2?2globlopt?4@"
 address = "0x107a9830"
+
+[[symbol]]
+name = "??_C@_08BDPO@?4drectve?$AA@"
+address = "0x107a038c"
+
+[[symbol]]
+name = "??_C@_05HCME@?4text?$AA@"
+address = "0x107a0398"
+
+[[symbol]]
+name = "??_C@_07BGIM@?4text$x?$AA@"
+address = "0x107a03a0"
+
+[[symbol]]
+name = "??_C@_08BHOL@?4xdata$x?$AA@"
+address = "0x107a03a8"
+
+[[symbol]]
+name = "??_C@_08CAKE@?4debug$T?$AA@"
+address = "0x107a03b4"
+
+[[symbol]]
+name = "??_C@_08IKPI@?4debug$P?$AA@"
+address = "0x107a03c0"
+
+[[symbol]]
+name = "??_C@_08HFEB@?4debug$S?$AA@"
+address = "0x107a03cc"
+
+[[symbol]]
+name = "??_C@_04LDCE@?4bss?$AA@"
+address = "0x107a03d8"
+
+[[symbol]]
+name = "??_C@_05CJPK@?4data?$AA@"
+address = "0x107a03e0"
+
+[[symbol]]
+name = "??_C@_06MGKN@?4const?$AA@"
+address = "0x107a03e8"
+
+[[symbol]]
+name = "??_C@_06IGOB@?4xdata?$AA@"
+address = "0x107a03f0"
+
+[[symbol]]
+name = "??_C@_06MHIB@?4rdata?$AA@"
+address = "0x107a03f8"
+
+[[symbol]]
+name = "??_C@_05DCHM@?4tls$?$AA@"
+address = "0x107a90ac"
