@@ -10,6 +10,14 @@ flags = "/O2"
 symbol = "fn_1060248a"
 
 [[function]]
+name = "v5c1_10602751"
+source = "targets/vc-5.0/v5c1/src/v5c1_10602751.cpp"
+address = "0x10602751"
+size = 42
+flags = "/O2"
+symbol = "fn_10602751"
+
+[[function]]
 name = "v5c1_10602b3c"
 source = "targets/vc-5.0/v5c1/src/v5c1_10602b3c.cpp"
 address = "0x10602b3c"
@@ -1242,6 +1250,14 @@ flags = "/O2"
 symbol = "fn_1063f704"
 
 [[function]]
+name = "v5c1_1063f77a"
+source = "targets/vc-5.0/v5c1/src/v5c1_1063f77a.cpp"
+address = "0x1063f77a"
+size = 30
+flags = "/O2"
+symbol = "fn_1063f77a"
+
+[[function]]
 name = "v5c1_1063f798"
 source = "targets/vc-5.0/v5c1/src/v5c1_1063f798.cpp"
 address = "0x1063f798"
@@ -1544,6 +1560,14 @@ address = "0x1064246a"
 size = 43
 flags = "/O2"
 symbol = "fn_1064246a"
+
+[[function]]
+name = "v5c1_10642636"
+source = "targets/vc-5.0/v5c1/src/v5c1_10642636.cpp"
+address = "0x10642636"
+size = 23
+flags = "/O2"
+symbol = "fn_10642636"
 
 [[function]]
 name = "v5c1_10642726"
@@ -2072,6 +2096,14 @@ address = "0x10647ff7"
 size = 27
 flags = "/O2"
 symbol = "fn_10647ff7"
+
+[[function]]
+name = "v5c1_106485b5"
+source = "targets/vc-5.0/v5c1/src/v5c1_106485b5.cpp"
+address = "0x106485b5"
+size = 44
+flags = "/O2"
+symbol = "fn_106485b5"
 
 [[function]]
 name = "v5c1_1064a38b"

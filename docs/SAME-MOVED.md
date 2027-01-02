@@ -45,15 +45,16 @@ Follow every jump from the start of the original function. Its range is the head
 1. A jump leaves the range, and its target is not in `ghidra_functions.txt`; or a conditional jump (`jcc`) goes to another function.
 2. A jump goes back to a lower address, but is not part of a loop: no path leads from its target to the jump again.
 3. A `jcc` is directly followed by a `jmp`.
+4. A `jmp` goes back to a lower address, and a `ret` stands between the two. Often this is part of a loop's body.
 
 Measured on 2 January 2027, without the two `CL.EXE`:
 
 | | functions | with a sign |
 |---|---|---|
-| `SAME-MOVED` | 2,305 | 2,046 (89%) |
-| `SAME` | 3,447 | 18 (0.5%) |
+| `SAME-MOVED` | 2,272 | 2,121 (93%) |
+| `SAME` | 3,480 | 20 (0.6%) |
 
-A sign is strong evidence and not proof. In `CL.EXE`, 23 of 230 `SAME` functions have one.
+A sign is strong evidence and not proof. In `CL.EXE`, 25 of 230 `SAME` functions have one.
 
 ## What to do
 

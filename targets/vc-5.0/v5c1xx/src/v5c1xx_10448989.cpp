@@ -1,5 +1,4 @@
-// 0x10448989 OPEN flags=/O2 size=74
-// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
+// 0x10448989 MATCH flags=/O2 size=74
 typedef struct S1 S1;
 struct S1 { int unk0; int unk4; int unk8; int fc; int f10; int unk14; int unk18; int f1c; int f20; int f24; int unk28; int f2c; int fn_10448989(void); };
 extern int g_104cc4c0;
@@ -11,16 +10,16 @@ void fn_10411540(void);
 int S1::fn_10448989(void)
 {
     int v0;
-
-    this->f1c = 0x40;
-    if ((v0 = fn_1041edd8(this->fc)) == g_104cc4c0) {
-        this->f10 = g_104cc4c0;
-        this->f20 = (int)fn_10416258;
-        this->f24 = (int)fn_10411540;
-        this->f2c = 0x17db;
+    f1c = 0x40;
+    v0 = fn_1041edd8(fc);
+    if (v0 != g_104cc4c0) {
+        f20 = (int)fn_10413c07;
+        f2c = 0x17dc;
     } else {
-        this->f20 = (int)fn_10413c07;
-        this->f2c = 0x17dc;
+        f10 = g_104cc4c0;
+        f20 = (int)fn_10416258;
+        f24 = (int)fn_10411540;
+        f2c = 0x17db;
     }
     return v0;
 }

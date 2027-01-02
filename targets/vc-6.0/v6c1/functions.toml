@@ -1592,6 +1592,14 @@ flags = "/O2"
 symbol = "fn_10633b56"
 
 [[function]]
+name = "v6c1_106346f5"
+source = "targets/vc-6.0/v6c1/src/v6c1_106346f5.cpp"
+address = "0x106346f5"
+size = 53
+flags = "/O2"
+symbol = "fn_106346f5"
+
+[[function]]
 name = "v6c1_10634e63"
 source = "targets/vc-6.0/v6c1/src/v6c1_10634e63.cpp"
 address = "0x10634e63"
