@@ -258,3 +258,23 @@ address = "0x107a9132"
 [[symbol]]
 name = "??_C@_02GOLC@P2?$AA@"
 address = "0x107a9136"
+
+[[symbol]]
+name = "??_C@_02OB@DB?$AA@"
+address = "0x107a6d56"
+
+[[symbol]]
+name = "??_C@_03LECP@DB?7?$AA@"
+address = "0x107a9698"
+
+[[symbol]]
+name = "??_C@_02JBML@?$CFc?$AA@"
+address = "0x107ae030"
+
+[[symbol]]
+name = "??_C@_0CC@JMLB@E?3?28168?2vc98?2p2?2src?2P2?2optimize?4@"
+address = "0x107a98b4"
+
+[[symbol]]
+name = "??_C@_0CA@ONKG@E?3?28168?2vc98?2p2?2src?2P2?2factor?4c?$AA@"
+address = "0x107a98d8"
