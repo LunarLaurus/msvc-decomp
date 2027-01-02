@@ -41,12 +41,28 @@ class Image:
             vsize, va, rsize, raw = struct.unpack_from('<4I', d, pe + 24 + optional + 40 * i + 8)
             part = d[raw:raw + min(rsize, vsize or rsize)]
             mem[va:va + len(part)] = part
-        self.mem, self.end = bytes(mem), self.base + size
+        self.mem, self.end, self.imports = bytes(mem), self.base + size, u32(d, pe + 24 + 104)
 
     def at(self, address, n):
         if not self.base <= address <= self.end - n:
             raise Bad(f'0x{address:08x} is outside the program')
         return self.mem[address - self.base:address - self.base + n]
+
+
+def imports(image):
+    """The address of each pointer that the program's import table fills in, by the imported name."""
+    out, at = {}, image.imports
+    text = lambda rva: image.mem[rva:image.mem.index(b'\0', rva)].decode('latin1')
+    while at and u32(image.mem, at + 12):
+        names, slots = u32(image.mem, at) or u32(image.mem, at + 16), u32(image.mem, at + 16)
+        n = 0
+        while u32(image.mem, names + 4 * n):
+            hint = u32(image.mem, names + 4 * n)
+            if not hint >> 31:
+                out[text(hint + 2)] = image.base + slots + 4 * n
+            n += 1
+        at += 20
+    return out
 
 
 class Obj:
@@ -90,13 +106,19 @@ class Obj:
 class Proof:
     def __init__(self, image, obj, address, symbols, linked):
         self.t, self.o, self.address, self.symbols, self.linked = image, obj, address, symbols, linked
+        self.imported = imports(image)
         self.md = capstone.Cs(capstone.CS_ARCH_X86, capstone.CS_MODE_32)
         self.md.detail = True
         self.cache = {}
 
     def named(self, name):
         m = NAMED.search(name)
-        return int(m[1], 16) if m else self.symbols.get(name)
+        if m:
+            return int(m[1], 16)
+        if name.startswith('__imp_') and name not in self.symbols:  # __imp__name or __imp__name@bytes, or a C++ name
+            plain = name[6:]
+            return self.imported.get(plain, self.imported.get(re.sub(r'@\d+$', '', plain[1:])))
+        return self.symbols.get(name)
 
     def ins(self, x):
         """The instruction at offset x of the object."""
@@ -293,7 +315,7 @@ class Proof:
                 on = self.through(x + i.size)
                 if on != following:
                     items.append((None, 'jump', None, on))
-        size = [i[3] if i[1] == 'code' else 2 for i in items]
+        size = [i[3] if i[1] == 'code' else 5 if i[2] is None else 6 for i in items]
         base = run[0][0]
         # a jump to the function that directly follows is left out
         last = items[-1]
@@ -310,12 +332,17 @@ class Proof:
                 raise Bad('a jump leads to code the walk did not reach')
             here = [own[index[p]] for p in places if p in index]
             return here[0] if here else places[0]
-        while True:  # the shortest jumps that reach
-            own, grown = [base + sum(size[:n]) for n in range(len(items))], False
+        # Every jump starts long and is made short where that reaches, until nothing changes: so the tool that moved the
+        # blocks left them. It writes a jump of 127 bytes forward long, though the short form reaches that far.
+        while True:
+            own, shrunk = [base + sum(size[:n]) for n in range(len(items))], False
             for n, i in enumerate(items):
-                if i[1] == 'jump' and size[n] == 2 and not -128 <= goal(i[3], own) - own[n] - 2 <= 127:
-                    size[n], grown = 5 if i[2] is None else 6, True
-            if not grown:
+                if i[1] == 'jump' and size[n] > 2:
+                    there = goal(i[3], own)
+                    # what lies behind the jump moves up with it
+                    if -128 <= there - own[n] - (size[n] if own[n] < there <= own[-1] else 2) < 127:
+                        size[n], shrunk = 2, True
+            if not shrunk:
                 break
         out = b''
         for n, i in enumerate(items):
