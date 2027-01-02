@@ -1,12 +1,12 @@
 # Proves every match: compiles all sources with the original compilers and compares the bytes (ci/prove.py).
-# pull_request_target: this file, ci/ and the settings come from main, and only the sources from the pull request, so a
-# pull request cannot change what checks it. Its code is compiled, never run.
+# On a pull request, ci/ and the settings come from main, and only the sources from the pull request. This file is the pull
+# request's own (GitHub blocks pull_request_target in public repositories), so look closely at one that changes .github/ or ci/.
 # The compilers are not in this repository. They come from public copies at a fixed commit, and ci/toolset.py takes only files
 # whose SHA-256 is in docs/toolsets/. No secret is used.
 name: prove
 
 on:
-  pull_request_target:
+  pull_request:
   push:
     branches: [main]
   workflow_dispatch:
@@ -29,6 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.pull_request && 'main' || github.sha }}
           persist-credentials: false
       - name: Take the sources from the pull request, merged with main
         if: github.event.pull_request
