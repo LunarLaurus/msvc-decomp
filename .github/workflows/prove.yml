@@ -60,7 +60,7 @@ jobs:
           git init -q "$RUNNER_TEMP/copy"
           git -C "$RUNNER_TEMP/copy" fetch -q --depth 1 "https://github.com/$repo" "$commit"
           git -C "$RUNNER_TEMP/copy" -c core.autocrlf=false checkout -q FETCH_HEAD
-          python3 ci/toolset.py "$RUNNER_TEMP/copy" "docs/toolsets/$name.SHA256SUMS" "compilers/$name/toolset"
+          python3 ci/toolset.py "$RUNNER_TEMP/copy" "docs/toolsets/$name.SHA256SUMS" "$RUNNER_TEMP/compilers/$name/toolset"
       - name: Install wine
         run: |
           sudo dpkg --add-architecture i386
@@ -72,4 +72,4 @@ jobs:
         env:
           WINEDEBUG: '-all'
           REDDINGTON_SKIP_REFRESH: '1'
-        run: python3 ci/prove.py ${{ matrix.program }} compilers
+        run: python3 ci/prove.py ${{ matrix.program }} "$RUNNER_TEMP/compilers"
