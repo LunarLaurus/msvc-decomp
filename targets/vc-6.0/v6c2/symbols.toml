@@ -470,3 +470,11 @@ address = "0x107a9504"
 [[symbol]]
 name = "??_C@_0BB@FPMM@__unwindtable$?$CFs?$AA@"
 address = "0x107a9518"
+
+[[symbol]]
+name = "??_C@_0L@GJMJ@Pch?5sym?5il?$AA@"
+address = "0x107a0464"
+
+[[symbol]]
+name = "??_C@_0L@CBIF@Pch?5exp?5il?$AA@"
+address = "0x107a0470"
