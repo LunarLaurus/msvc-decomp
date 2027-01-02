@@ -51,8 +51,8 @@ Measured on 2 January 2027, without the two `CL.EXE`:
 
 | | functions | with a sign |
 |---|---|---|
-| `SAME-MOVED` | 2,272 | 2,121 (93%) |
-| `SAME` | 3,480 | 20 (0.6%) |
+| `SAME-MOVED` | 2,270 | 2,120 (93%) |
+| `SAME` | 3,482 | 21 (0.6%) |
 
 A sign is strong evidence and not proof. In `CL.EXE`, 25 of 230 `SAME` functions have one.
 
