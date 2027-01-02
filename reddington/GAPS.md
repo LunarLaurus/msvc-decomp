@@ -7,7 +7,8 @@ entry. That walk is a script outside this repository, and its word is not a matc
 1. **Jump tables with unused entries.** For a `switch` whose `default` is `__assume(0)`, the compiler writes 0 for a
    value that has no `case`. The walk of the target seems to end the table at the first 0, so later entries are never
    reached: "the object's code at offset N has no counterpart in the target".
-   Cases: `10702677`, `1070d368`, `10730701`, `107633a3`.
+   Cases: `10702677`, `1070d368`, `10730701`, `107633a3`,
+   `1074065b`.
 2. **A tail jump joined with the branch before it.** The object has `je L; jmp fn`; in the target the tool that moved
    the blocks left `jne fn`. Case: `1078c9d4`.
 3. **A tail jump dropped because its function follows directly.** Cases: `1074032b`, which runs on into
@@ -34,5 +35,6 @@ entry. That walk is a script outside this repository, and its word is not a matc
    object's code at offset 56 has no counterpart in the target"; its jump table has an unused entry, so perhaps kind 1).
    Also `1070791f`, `1071c5b3` and `1078c6a3` ("the instruction at ... differs"), and `10757d4b` ("the fixup at
    0x107835a4 to ... has another value in the target").
+   Also `10708e3e` ("the instruction at 0x10708fb6 is the counterpart of code that also...") and `1072e2b1` ("the instruction at 0x1072e525 is the counterpart of two places in the object").
 
 The causes named under 1 and 2 are read from the messages and the two codes, not from the gate's source.
