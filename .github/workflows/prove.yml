@@ -1,0 +1,75 @@
+# Proves every match: compiles all sources with the original compilers and compares the bytes (ci/prove.py).
+# pull_request_target: this file, ci/ and the settings come from main, and only the sources from the pull request, so a
+# pull request cannot change what checks it. Its code is compiled, never run.
+# The compilers are not in this repository. They come from public copies at a fixed commit, and ci/toolset.py takes only files
+# whose SHA-256 is in docs/toolsets/. No secret is used.
+name: prove
+
+on:
+  pull_request_target:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: prove-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  prove:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        program: [v6c2, v6cl, v6c1, v6c1xx, v5c2, v5cl, v5c1, v5c1xx]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Take the sources from the pull request, merged with main
+        if: github.event.pull_request
+        env:
+          PR: ${{ github.event.pull_request.number }}
+        run: |
+          git fetch -q --depth 1 origin "refs/pull/$PR/merge"
+          if git ls-tree -r FETCH_HEAD targets | grep -v '^100644 '; then echo "only plain files are allowed"; exit 1; fi
+          rm -rf targets
+          git checkout -q FETCH_HEAD -- targets
+          git checkout -q HEAD -- 'targets/*/ghidra_functions.txt'
+      - name: Get Reddington
+        env:
+          VERSION: v0.127.1
+          SHA256: 2208a501adc4852d50bee5a2b0dd933a75c53f2b2c708c6c28cc845392411f64
+        run: |
+          mkdir -p "$RUNNER_TEMP/bin"
+          curl -fsSL --retry 3 -o "$RUNNER_TEMP/bin/reddington" \
+            "https://github.com/LunarLaurus/reddington/releases/download/$VERSION/reddington-$VERSION-linux-amd64"
+          echo "$SHA256  $RUNNER_TEMP/bin/reddington" | sha256sum -c -
+          chmod +x "$RUNNER_TEMP/bin/reddington"
+          echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
+      - name: Get the compiler
+        run: |
+          case ${{ matrix.program }} in
+            v6*) name=vc-6.0-8168 repo=isledecomp/MSVC600-8168 commit=93d5bbe2582aa5b78a3a8dddd9498530fdd74061 ;;
+            v5*) name=vc-5.0-sp3 repo=archaic-msvc/msvc500sp3 commit=259a03f0bc863de5baf657ec064cb60cb20a2cdc ;;
+          esac
+          git init -q "$RUNNER_TEMP/copy"
+          git -C "$RUNNER_TEMP/copy" fetch -q --depth 1 "https://github.com/$repo" "$commit"
+          git -C "$RUNNER_TEMP/copy" -c core.autocrlf=false checkout -q FETCH_HEAD
+          python3 ci/toolset.py "$RUNNER_TEMP/copy" "docs/toolsets/$name.SHA256SUMS" "$RUNNER_TEMP/compilers/$name/toolset"
+      - name: Install wine
+        run: |
+          sudo dpkg --add-architecture i386
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends wine wine32:i386 > /dev/null
+          python3 -m pip install -q --break-system-packages capstone==5.0.6
+          WINEDEBUG=-all WINEDLLOVERRIDES="mscoree,mshtml=" wineboot -i
+      - name: Prove every match
+        env:
+          WINEDEBUG: '-all'
+          REDDINGTON_SKIP_REFRESH: '1'
+        run: python3 ci/prove.py ${{ matrix.program }} "$RUNNER_TEMP/compilers"
