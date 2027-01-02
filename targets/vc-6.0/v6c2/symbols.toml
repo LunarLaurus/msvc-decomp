@@ -446,3 +446,15 @@ address = "0x107a047c"
 [[symbol]]
 name = "??_C@_0BO@HFAO@E?3?28168?2vc98?2p2?2src?2P2?2coff?4c?$AA@"
 address = "0x107a908c"
+
+[[symbol]]
+name = "??_C@_05IGEK@?4file?$AA@"
+address = "0x107a0484"
+
+[[symbol]]
+name = "??_C@_0CB@FEDE@E?3?28168?2vc98?2p2?2src?2P2?2getattr?4c@"
+address = "0x107a9000"
+
+[[symbol]]
+name = "??_C@_08MIDI@$unused$?$AA@"
+address = "0x107a9104"
