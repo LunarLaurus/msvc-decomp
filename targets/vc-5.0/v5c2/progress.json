@@ -1,8 +1,8 @@
 {
 "schema": 1,
 "site": {"id":"msvc-decomp","title":"Microsoft Visual C++ compilers","publisher":"Microsoft","build":"Visual C++ 5.0 SP3 and 6.0 (build 8168)","rights":"Microsoft","owner":"LunarLaurus","runtime_label":"The compiler's run-time library","prefix":"v5c2","exe":"bin/c2.exe","compiler":"msvc-5.0-sp3","flags":"/O2"},
-"generated": "2027-01-02T19:27:35Z",
-"commit": "6b5f614",
+"generated": "2027-01-02T20:31:12Z",
+"commit": "8c54bea",
 "overall": {"matched":507,"matched_bytes":28335,"open":407,"program_functions":2359,"program_bytes":573404,"matched_pct_bytes":4.941542088998332,"matched_pct_functions":21.492157693938108,"basis":"contributor-claimed"},
 "bands": [
 {"label":"1-16","total":103,"matched":63,"bytes_total":1147,"bytes_matched":717},

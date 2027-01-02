@@ -1,21 +1,21 @@
 {
 "schema": 1,
 "site": {"id":"msvc-decomp","title":"Microsoft Visual C++ compilers","publisher":"Microsoft","build":"Visual C++ 5.0 SP3 and 6.0 (build 8168)","rights":"Microsoft","owner":"LunarLaurus","runtime_label":"The compiler's run-time library","prefix":"v6c2","exe":"BIN/C2.DLL","compiler":"msvc-6.0-8168","flags":"/O2"},
-"generated": "2027-01-02T19:27:35Z",
-"commit": "6b5f614",
-"overall": {"matched":559,"matched_bytes":32091,"open":454,"program_functions":2470,"program_bytes":622580,"matched_pct_bytes":5.154518294837612,"matched_pct_functions":22.63157894736842,"basis":"contributor-claimed"},
+"generated": "2027-01-02T20:31:12Z",
+"commit": "8c54bea",
+"overall": {"matched":559,"matched_bytes":32091,"open":454,"program_functions":2472,"program_bytes":622580,"matched_pct_bytes":5.154518294837612,"matched_pct_functions":22.613268608414238,"basis":"contributor-claimed"},
 "bands": [
 {"label":"1-16","total":130,"matched":57,"bytes_total":1417,"bytes_matched":702},
-{"label":"17-32","total":218,"matched":110,"bytes_total":5374,"bytes_matched":2687},
-{"label":"33-64","total":432,"matched":185,"bytes_total":20280,"bytes_matched":8230},
+{"label":"17-32","total":219,"matched":111,"bytes_total":5395,"bytes_matched":2708},
+{"label":"33-64","total":433,"matched":186,"bytes_total":20324,"bytes_matched":8259},
 {"label":"65-128","total":511,"matched":110,"bytes_total":46892,"bytes_matched":8519},
 {"label":"129-256","total":513,"matched":56,"bytes_total":94277,"bytes_matched":7652},
 {"label":"257-512","total":344,"matched":25,"bytes_total":127338,"bytes_matched":3400},
-{"label":"513-1024","total":220,"matched":8,"bytes_total":157536,"bytes_matched":395},
+{"label":"513-1024","total":220,"matched":8,"bytes_total":157471,"bytes_matched":395},
 {"label":"1025+","total":103,"matched":6,"bytes_total":169478,"bytes_matched":456}
 ],
 "flags": [
-{"flags":"/O2 /Gr /Ow","count":410},
+{"flags":"/O2 /Gr /Ow","count":412},
 {"flags":"/O2 /Oy /G5 /Gy","count":97},
 {"flags":"/O2 /Gr /Ow /Zp1","count":21},
 {"flags":"/O2 /Oy /G5 /Oa /Gy","count":12},
@@ -563,6 +563,8 @@
 [276389095,92],
 [276389352,82],
 [276391192,60],
+[276392329,21],
+[276392350,29],
 [276392541,67],
 [276392608,65],
 [276392922,36],
@@ -585,7 +587,7 @@
 [276395864,18],
 [276395882,366]
 ],
-"regions": {"program":{"start":275779584,"end":276402176,"functions":2471},"library":{"start":276402176,"end":276402176,"functions":0},"thunks":{"start":0,"functions":0}},
+"regions": {"program":{"start":275779584,"end":276402176,"functions":2473},"library":{"start":276402176,"end":276402176,"functions":0},"thunks":{"start":0,"functions":0}},
 "parts": [
 {"key":"program","label":"The program's own code","basis":"contributor-claimed","functions":2470,"bytes":463073,"matched":557,"matched_bytes":32041,"passed":null,"passed_bytes":null},
 {"key":"mfc","label":"Microsoft's MFC library","basis":"contributor-claimed","functions":0,"bytes":0,"matched":0,"matched_bytes":0,"passed":null,"passed_bytes":null},
