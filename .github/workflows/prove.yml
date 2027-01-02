@@ -1,8 +1,8 @@
 # Proves every match: compiles all sources with the original compilers and compares the bytes (ci/prove.py).
 # pull_request_target: this file, ci/ and the settings come from main, and only the sources from the pull request, so a
 # pull request cannot change what checks it. Its code is compiled, never run.
-# The compilers are not public. They come from a private repository, read with the deploy key in the secret
-# COMPILERS_KEY. Never put them in a cache or an artifact: pull requests can read those.
+# The compilers are not in this repository. They come from public copies at a fixed commit, and ci/toolset.py takes only files
+# whose SHA-256 is in docs/toolsets/. No secret is used.
 name: prove
 
 on:
@@ -25,13 +25,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        program: [v6c2, v6cl, v6c1, v6c1xx]
-        toolset: [vc-6.0-8168]
-        include:
-          - {program: v5c2, toolset: vc-5.0-sp3}
-          - {program: v5cl, toolset: vc-5.0-sp3}
-          - {program: v5c1, toolset: vc-5.0-sp3}
-          - {program: v5c1xx, toolset: vc-5.0-sp3}
+        program: [v6c2, v6cl, v6c1, v6c1xx, v5c2, v5cl, v5c1, v5c1xx]
     steps:
       - uses: actions/checkout@v7
         with:
@@ -58,15 +52,15 @@ jobs:
           chmod +x "$RUNNER_TEMP/bin/reddington"
           echo "$RUNNER_TEMP/bin" >> "$GITHUB_PATH"
       - name: Get the compiler
-        uses: actions/checkout@v7
-        with:
-          repository: LunarLaurus/legacy-compiler-decomp
-          ssh-key: ${{ secrets.COMPILERS_KEY }}
-          persist-credentials: false
-          sparse-checkout: ${{ matrix.toolset }}/toolset
-          path: compilers
-      - name: Check the compiler's files
-        run: cd "compilers/${{ matrix.toolset }}/toolset" && sha256sum -c --quiet "$GITHUB_WORKSPACE/docs/toolsets/${{ matrix.toolset }}.SHA256SUMS"
+        run: |
+          case ${{ matrix.program }} in
+            v6*) name=vc-6.0-8168 repo=isledecomp/MSVC600-8168 commit=93d5bbe2582aa5b78a3a8dddd9498530fdd74061 ;;
+            v5*) name=vc-5.0-sp3 repo=archaic-msvc/msvc500sp3 commit=259a03f0bc863de5baf657ec064cb60cb20a2cdc ;;
+          esac
+          git init -q "$RUNNER_TEMP/copy"
+          git -C "$RUNNER_TEMP/copy" fetch -q --depth 1 "https://github.com/$repo" "$commit"
+          git -C "$RUNNER_TEMP/copy" -c core.autocrlf=false checkout -q FETCH_HEAD
+          python3 ci/toolset.py "$RUNNER_TEMP/copy" "docs/toolsets/$name.SHA256SUMS" "compilers/$name/toolset"
       - name: Install wine
         run: |
           sudo dpkg --add-architecture i386
