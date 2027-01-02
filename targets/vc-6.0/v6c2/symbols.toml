@@ -12,7 +12,8 @@ address = "0x1070292d"
 name = "__allshl"
 address = "0x10701c5c"
 
-# String and floating constants. Each was found by its value, which stands once in C2.DLL.
+# String and floating constants: the address that the code of C2.DLL itself uses where the source names the constant,
+# and where C2.DLL has the same value.
 
 [[symbol]]
 name = "??_C@_0CE@FAHN@E?3?28168?2vc98?2p2?2src?2P2?2x86?2MDmis@"
@@ -49,3 +50,19 @@ address = "0x107a9110"
 [[symbol]]
 name = "??_C@_0BP@HPJA@E?3?28168?2vc98?2p2?2src?2P2?2color?4c?$AA@"
 address = "0x107a97cc"
+
+[[symbol]]
+name = "??_C@_04OBKB@?$CF02x?$AA@"
+address = "0x107a6df0"
+
+[[symbol]]
+name = "??_C@_05DIGL@?$CF05lx?$AA@"
+address = "0x107a6df8"
+
+[[symbol]]
+name = "??_C@_01FCOA@?5?$AA@"
+address = "0x107a6dee"
+
+[[symbol]]
+name = "??_C@_0BO@BNON@E?3?28168?2vc98?2p2?2src?2P2?2emit?4c?$AA@"
+address = "0x107a8f44"
