@@ -1,8 +1,8 @@
 {
 "schema": 1,
 "site": {"id":"msvc-decomp","title":"Microsoft Visual C++ compilers","publisher":"Microsoft","build":"Visual C++ 5.0 SP3 and 6.0 (build 8168)","rights":"Microsoft","owner":"LunarLaurus","runtime_label":"The compiler's run-time library","prefix":"v6c1","exe":"BIN/C1.DLL","compiler":"msvc-6.0-8168","flags":"/O2"},
-"generated": "2027-01-02T17:10:41Z",
-"commit": "edc55a1",
+"generated": "2027-01-02T19:27:35Z",
+"commit": "6b5f614",
 "overall": {"matched":399,"matched_bytes":23575,"open":231,"program_functions":1472,"program_bytes":331721,"matched_pct_bytes":7.10687595901375,"matched_pct_functions":27.105978260869566,"basis":"contributor-claimed"},
 "bands": [
 {"label":"1-16","total":75,"matched":47,"bytes_total":780,"bytes_matched":503},
@@ -443,6 +443,7 @@
 ["2026-12-31T14:27:49Z",399,23575]
 ],
 "documents": [
+["docs/SAME-MOVED.md","SAME and SAME-MOVED"],
 ["docs/TOOLCHAIN.md","Toolchain"]
 ],
 "target": {"version":"vc-6.0","prefix":"v6c1","title":"C1.DLL","compiler":"Visual C++ 6.0, the release build (12.00.8168)"},

@@ -1,8 +1,8 @@
 {
 "schema": 1,
 "site": {"id":"msvc-decomp","title":"Microsoft Visual C++ compilers","publisher":"Microsoft","build":"Visual C++ 5.0 SP3 and 6.0 (build 8168)","rights":"Microsoft","owner":"LunarLaurus","runtime_label":"The compiler's run-time library","prefix":"v5cl","exe":"bin/cl.exe","compiler":"msvc-5.0-sp3","flags":"/O1 /MD"},
-"generated": "2027-01-02T17:10:41Z",
-"commit": "edc55a1",
+"generated": "2027-01-02T19:27:35Z",
+"commit": "6b5f614",
 "overall": {"matched":109,"matched_bytes":14468,"open":7,"program_functions":117,"program_bytes":20420,"matched_pct_bytes":70.85210577864838,"matched_pct_functions":93.16239316239316,"basis":"contributor-claimed"},
 "bands": [
 {"label":"1-16","total":14,"matched":6,"bytes_total":144,"bytes_matched":55},
@@ -148,6 +148,7 @@
 ["2026-12-31T14:27:49Z",109,14468]
 ],
 "documents": [
+["docs/SAME-MOVED.md","SAME and SAME-MOVED"],
 ["docs/TOOLCHAIN.md","Toolchain"]
 ],
 "target": {"version":"vc-5.0","prefix":"v5cl","title":"cl.exe","compiler":"Visual C++ 5.0 SP3 (cl 11.00.7022, c1xx and c2 11.00.7303)"},
