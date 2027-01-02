@@ -17,10 +17,11 @@ entry. That walk is a script outside this repository, and its word is not a matc
    counterpart of code that also equals" or "is the counterpart of two places in the object".
    Cases: `1070285f`, `1071f99f`, `1073b368`, `10759394`, `10763185`.
 5. **Bytes inside the listed size that no branch reaches**: "is neither compared, a followed jump nor padding".
-   Cases: `1070d833`, `10743363`, `1078dc8d`.
+   Cases: `1070d833`, `10713651`, `10743363`, `1078dc8d`.
 6. **The filter and handler of `__try`, moved away from their function.** "data table referenced at ...: the pointer at
    address ... refers into the function". Cases: `107577bb`, `107578b8`.
 7. **A string in a moved block.** The gate refuses "the fixup at address 0x1076a9aa" although the string it points to
-   has the same bytes up to and with its 0. Case: `10750403`. The cause is not known.
+   has the same bytes up to and with its 0. Case: `10750403`. In `10774e51` it is "the symbol map does
+   not hold" the string. The cause is not known.
 
 The causes named under 1 and 2 are read from the messages and the two codes, not from the gate's source.
