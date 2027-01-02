@@ -11,3 +11,41 @@ address = "0x1070292d"
 [[symbol]]
 name = "__allshl"
 address = "0x10701c5c"
+
+# String and floating constants. Each was found by its value, which stands once in C2.DLL.
+
+[[symbol]]
+name = "??_C@_0CE@FAHN@E?3?28168?2vc98?2p2?2src?2P2?2x86?2MDmis@"
+address = "0x107a59f8"
+
+[[symbol]]
+name = "??_C@_02GIEM@?0?5?$AA@"
+address = "0x107a6d32"
+
+[[symbol]]
+name = "??_C@_03IMDO@?$CFs?3?$AA@"
+address = "0x107a6d80"
+
+[[symbol]]
+name = "??_C@_07CILF@?$CFs?5PTR?5?$AA@"
+address = "0x107a6d84"
+
+[[symbol]]
+name = "__real@8@3ffe8000000000000000"
+address = "0x107a8d68"
+
+[[symbol]]
+name = "??_C@_0BO@JKGH@E?3?28168?2vc98?2p2?2src?2P2?2misc?4c?$AA@"
+address = "0x107a903c"
+
+[[symbol]]
+name = "??_C@_0CC@GPFP@E?3?28168?2vc98?2p2?2src?2P2?2coffemit?4@"
+address = "0x107a90e0"
+
+[[symbol]]
+name = "??_C@_0CC@DLCJ@E?3?28168?2vc98?2p2?2src?2P2?2p2symtab?4@"
+address = "0x107a9110"
+
+[[symbol]]
+name = "??_C@_0BP@HPJA@E?3?28168?2vc98?2p2?2src?2P2?2color?4c?$AA@"
+address = "0x107a97cc"

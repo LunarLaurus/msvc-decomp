@@ -1,7 +1,5 @@
 // 0x10766140 OPEN flags=/O2 /Gr /Ow size=69
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x1077f7ca to "??_C@_0BO@JKGH@E?3?28168?2vc98?2p2?2src?2P2?2...
-// DISTANCE order=46 size=91 slots=0 regs_local=0 regs_eval=0 bytes=48
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // MscGetIntrinArgType in the debug symbols of a later release of this program.
 struct INTRIN { short type; char unk2[10]; unsigned char fc; char unkd[3]; };
 struct ARGS { short id; short types[6]; };

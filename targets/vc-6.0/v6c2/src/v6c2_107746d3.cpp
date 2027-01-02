@@ -1,7 +1,5 @@
 // 0x107746d3 OPEN flags=/O2 /Gr /Ow size=154
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x1077472a to "??_C@_02GIEM@?0?5?$AA@", which the symbol map does not hold cannot be resolved
-// DISTANCE order=8 size=0 slots=0 regs_local=0 regs_eval=0 bytes=70
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // MdPrintInstr in the debug symbols of a later release of this program.
 struct OPERAND { OPERAND *next; int unk4; short unk8; unsigned short fa; };
 struct TUPLE { int unk0; int f4; int unk8[4]; OPERAND *f18; OPERAND *f1c; };

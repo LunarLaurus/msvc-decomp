@@ -1,7 +1,5 @@
 // 0x107432d7 OPEN flags=/O2 /Gr /Ow size=140
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x10783776 to "??_C@_0CC@DLCJ@E?3?28168?2vc98?2p2?2...
-// DISTANCE order=38 size=20 slots=0 regs_local=0 regs_eval=0 bytes=97
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 #define _CRTIMP __declspec(dllimport)
 #include <string.h>
 struct SYM { int unk0; unsigned char f4; char unk5[15]; unsigned f14; char *f18; };

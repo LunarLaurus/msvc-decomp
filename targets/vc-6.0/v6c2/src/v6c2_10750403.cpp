@@ -1,7 +1,5 @@
 // 0x10750403 OPEN flags=/O2 /Gr /Ow /Zp1 size=196
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x1076a9aa to "??_C@_0CE@FAHN@E?3?28168?2vc98?2p2?2src...
-// DISTANCE order=61 size=28 slots=0 regs_local=0 regs_eval=0 bytes=154
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // MscAddToSegment in the debug symbols of a later release of this program.
 #define min(a, b) ((a) < (b) ? (a) : (b))
 #define max(a, b) ((a) > (b) ? (a) : (b))

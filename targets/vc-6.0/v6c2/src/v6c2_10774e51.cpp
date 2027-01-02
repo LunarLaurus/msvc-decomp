@@ -1,7 +1,5 @@
 // 0x10774e51 OPEN flags=/O2 /Gr /Ow size=163
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x10774e79 to "??_C@_07CILF@?$CFs?5PTR?5?$AA@", which the symbol map does not hold cannot be resolved
-// DISTANCE order=42 size=3 slots=0 regs_local=0 regs_eval=0 bytes=0
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // MdPrintPrefix in the debug symbols of a later release of this program.
 struct TUPLE { int unk0; int f4; unsigned char f8; char unk9[8]; unsigned char f11; };
 extern int g_107ae02c;

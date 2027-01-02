@@ -1,7 +1,5 @@
 // 0x1077a96d OPEN flags=/O2 /Gr /Ow size=174
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x1077a9f3 to "__real@8@3ffe8000000000000000", which the symbol map does not hold cannot be resolved
-// DISTANCE order=8 size=0 slots=0 regs_local=0 regs_eval=0 bytes=85
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // SchmdBlockNeedPreSchedule in the debug symbols of a later release of this program.
 struct OPINFO { int f0; int f4; int unk8; };
 struct TUPLE { TUPLE *next; unsigned f4; unsigned char f8; unsigned char f9; unsigned short fa; };

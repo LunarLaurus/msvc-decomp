@@ -1,7 +1,5 @@
 // 0x10759216 OPEN flags=/O2 /Gr /Ow size=131
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x107819e9 to "??_C@_0CC@GPFP@E?3?28168?2vc98?2p2?2s...
-// DISTANCE order=46 size=45 slots=0 regs_local=0 regs_eval=0 bytes=103
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 #define _CRTIMP __declspec(dllimport)
 #include <stdio.h>
 struct CHUNK { CHUNK *next; char data[500]; };
