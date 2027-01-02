@@ -24,11 +24,11 @@ No compiler media, libraries or disassembly are in this repository. You need you
 - **[Reddington](https://github.com/LunarLaurus/reddington)** is the judge and the bookkeeper. It compiles a source,
   compares the result with your copy of the program and prints `SAME` or the first difference. It also set up this
   repository's layout, checks and progress pages.
-- **[Anachron-R](https://github.com/LunarLaurus/anachron-r)** supplies the compiler on Linux. It turns your own copy
-  of an old compiler into a native program, so Reddington can run it without Wine. On Windows the original compiler
-  also works.
+- **The compiler** is your own copy. It runs as it is on Windows, and under Wine on Linux and macOS.
+- **[Anachron-R](https://github.com/LunarLaurus/anachron-r)** is the other way on Linux. It turns your own copy of an old
+  compiler into a native program, so Reddington can run it without Wine.
 
-Build the two compilers with Anachron-R from your own copies. Its
+To use Anachron-R, build the two compilers with it from your own copies. Its
 [Microsoft guide](https://github.com/LunarLaurus/anachron-r/blob/main/docs/microsoft.md) lists what each needs:
 
 ```sh
@@ -40,22 +40,24 @@ Built programs hold translated compiler code. Keep them private and never commit
 
 ## Checking a program
 
-From the top of the repository, with Reddington v0.114.0 or later and the compiler in the table:
+From the top of the repository, with the compiler in the table and the Reddington version that `.github/workflows/check.yml`
+names:
 
 ```sh
 reddington x86gate regress --target orig/<version>/<file> --functions targets/<version>/<prefix>/functions.toml \
     --functions-sha256 <sha256 of that file> --symbols-from-names --symbols targets/<version>/<prefix>/symbols.toml \
-    --compiler-dir <your compiler folder> --compiler <profile> --compiler-program <Anachron-R program> --max-masked 0
+    --compiler-dir <your compiler folder> --compiler <profile> --max-masked 0
 ```
 
-`<your compiler folder>` holds the original `BIN` and `INCLUDE`. Leave out `--compiler-program` if you use the
-original compiler.
+`<your compiler folder>` holds the original `BIN` and `INCLUDE`. Add `--runner wine` for Wine, or
+`--compiler-program <program>` for one that Anachron-R built.
 
-Only `SAME` counts.
+Only `SAME` counts as a match. `SAME-MOVED`, equal except for where blocks of code stand, is counted apart.
 
 ## Contributing
 
-See Reddington's [working on a project](https://github.com/LunarLaurus/reddington/blob/main/docs/working-on-a-project.md).
+[AGENTS.md](AGENTS.md) has the rules, for people and for AI agents. See also Reddington's
+[working on a project](https://github.com/LunarLaurus/reddington/blob/main/docs/working-on-a-project.md).
 
 ## Licence
 
