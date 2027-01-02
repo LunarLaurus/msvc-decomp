@@ -110,3 +110,119 @@ address = "0x107a998c"
 [[symbol]]
 name = "??_C@_0M@CCKJ@__cor_?$CFs_?$CFX?$AA@"
 address = "0x107a913c"
+
+[[symbol]]
+name = "??_C@_02DILL@?$CFs?$AA@"
+address = "0x107a6d70"
+
+[[symbol]]
+name = "??_C@_0BO@JAMM@E?3?28168?2vc98?2p2?2src?2P2?2list?4c?$AA@"
+address = "0x107a9654"
+
+[[symbol]]
+name = "??_C@_04PGII@0?$CFxH?$AA@"
+address = "0x107a9690"
+
+[[symbol]]
+name = "??_C@_01KMMP@?$CJ?$AA@"
+address = "0x107a96c2"
+
+[[symbol]]
+name = "??_C@_08ODFD@?$CFld?5DUP?$CI?$AA@"
+address = "0x107a96d8"
+
+[[symbol]]
+name = "??_C@_0M@FLL@?$CF08lx?$CF08lxH?$AA@"
+address = "0x107a96e4"
+
+[[symbol]]
+name = "??_C@_05FCEF@0?$CFlxH?$AA@"
+address = "0x107a96f0"
+
+[[symbol]]
+name = "??_C@_06FFKE@0?$CF01xH?$AA@"
+address = "0x107a96f8"
+
+[[symbol]]
+name = "??_C@_04MMMP@FLAT?$AA@"
+address = "0x107a5754"
+
+[[symbol]]
+name = "??_C@_06LEOL@endif?6?$AA@"
+address = "0x107a6c64"
+
+[[symbol]]
+name = "??_C@_0CA@JEJK@?7ASSUME?7CS?3?5?$CFs?0?5DS?3?5?$CFs?0?5SS?3?5?$CFs?6?$AA@"
+address = "0x107a6c6c"
+
+[[symbol]]
+name = "??_C@_03HKGO@?5?$CFs?$AA@"
+address = "0x107a6c8c"
+
+[[symbol]]
+name = "??_C@_01KMAE@?0?$AA@"
+address = "0x107a6c90"
+
+[[symbol]]
+name = "??_C@_08LBLD@?$CFs?7GROUP?$AA@"
+address = "0x107a6c94"
+
+[[symbol]]
+name = "??_C@_0CE@INLA@E?3?28168?2vc98?2p2?2src?2P2?2x86?2mdlis@"
+address = "0x107a6ca0"
+
+[[symbol]]
+name = "??_C@_0CF@BPBM@if?5?$EAVersion?5gt?5510?6?4model?5FLAT?6e@"
+address = "0x107a6cc4"
+
+[[symbol]]
+name = "??_C@_0BE@BFNJ@include?5listing?4inc?$AA@"
+address = "0x107a6cec"
+
+[[symbol]]
+name = "??_C@_0BB@MML@?7TITLE?7?$CFs?6?7?4386P?$AA@"
+address = "0x107a6d00"
+
+[[symbol]]
+name = "??_C@_05MJOH@CONST?$AA@"
+address = "0x107a012c"
+
+[[symbol]]
+name = "??_C@_09HLKI@$$SYMBOLS?$AA@"
+address = "0x107a0134"
+
+[[symbol]]
+name = "??_C@_03CJHN@BSS?$AA@"
+address = "0x107a0450"
+
+[[symbol]]
+name = "??_C@_04IDIA@DATA?$AA@"
+address = "0x107a0454"
+
+[[symbol]]
+name = "??_C@_04MFAJ@CODE?$AA@"
+address = "0x107a045c"
+
+[[symbol]]
+name = "??_C@_03FKMI@TLS?$AA@"
+address = "0x107a5720"
+
+[[symbol]]
+name = "??_C@_07LOPI@$$TYPES?$AA@"
+address = "0x107a5724"
+
+[[symbol]]
+name = "??_C@_06IKJE@DEBTYP?$AA@"
+address = "0x107a572c"
+
+[[symbol]]
+name = "??_C@_06MJPG@DEBSYM?$AA@"
+address = "0x107a5734"
+
+[[symbol]]
+name = "??_C@_01PGLG@j?$AA@"
+address = "0x107a6d74"
+
+[[symbol]]
+name = "??_C@_04NJIP@npad?$AA@"
+address = "0x107a6d78"
