@@ -12,6 +12,18 @@ address = "0x1070292d"
 name = "__allshl"
 address = "0x10701c5c"
 
+# The same for a signed shift to the right.
+
+[[symbol]]
+name = "__allshr"
+address = "0x10701c7a"
+
+# The gate does not read the address out of this decorated name, which has an __int64 parameter ("_J").
+
+[[symbol]]
+name = "?fn_10701bcd@@YIPAUTUPLE@@G_J@Z"
+address = "0x10701bcd"
+
 # String and floating constants: the address that the code of C2.DLL itself uses where the source names the constant,
 # and where C2.DLL has the same value.
 

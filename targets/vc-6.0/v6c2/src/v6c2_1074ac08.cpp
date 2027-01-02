@@ -1,7 +1,5 @@
 // 0x1074ac08 OPEN flags=/O2 /Gr /Oa size=353
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x107927fc to "__allshr", which the symbol map d...
-// DISTANCE order=148 size=239 slots=2 regs_local=0 regs_eval=0 bytes=278
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; int unkc; short unk10; char f12; char unk13; int unk14; union { __int64 value; struct { TUPLE *f18; TUPLE *f1c; }; }; };
 extern int g_1079f1a8;
 __int64 fn_1074ad69(TUPLE *);

@@ -1,7 +1,5 @@
 // 0x10747c6a OPEN flags=/O2 /Gr size=337
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x10747ced to "?fn_10701bcd@@YIPAUTUPLE@@G_J...
-// DISTANCE order=61 size=79 slots=0 regs_local=0 regs_eval=0 bytes=261
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // LoptCountedLoop in the debug symbols of a later release of this program.
 struct SYM { int unk0[19]; int *f4c; struct USE *f50; };
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; union { unsigned short fa; char fab; }; int unkc; unsigned short f10; char unk12; char f13; TUPLE *f14; union { TUPLE *f18; __int64 value; struct { int unk18; TUPLE *f1c; }; }; };

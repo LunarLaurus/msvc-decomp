@@ -1,7 +1,5 @@
 // 0x1070635a OPEN flags=/O2 /Gr size=182
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x107864aa to "?fn_10701bcd@@YIPAUTUPLE@@G_J...
-// DISTANCE order=191 size=442 slots=0 regs_local=7 regs_eval=0 bytes=132
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // const_cvt in the debug symbols of a later release of this program.
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; int unkc; char unk10; unsigned char f11; short unk12; union { int f14; struct REAL *real; }; __int64 value; };
 struct REAL;

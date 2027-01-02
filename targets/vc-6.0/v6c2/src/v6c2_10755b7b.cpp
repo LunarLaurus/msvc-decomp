@@ -1,7 +1,5 @@
 // 0x10755b7b OPEN flags=/O2 /Gr /Ow size=302
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x10755bef to "?fn_10701bcd@@YIPAUTUPLE@@G_J@Z", which the symbol map does not hold cannot be resolved
-// DISTANCE order=79 size=14 slots=0 regs_local=0 regs_eval=0 bytes=198
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // EhgUpdateEhState in the debug symbols of a later release of this program.
 struct BLOCK;
 struct EXTRA { int unk0; int f4; int unk8[2]; };

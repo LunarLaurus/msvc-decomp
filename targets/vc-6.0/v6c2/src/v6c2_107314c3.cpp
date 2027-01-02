@@ -1,7 +1,5 @@
 // 0x107314c3 OPEN flags=/O2 /Gr size=592
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x10731601 to "?fn_10701bcd@@YIPAUTUPLE@@G_J@Z", which the symbol map does not hold cannot be resolved
-// DISTANCE order=161 size=32 slots=0 regs_local=1 regs_eval=2 bytes=419
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // RdrAssign in the debug symbols of a later release of this program.
 struct SYM { int unk0; unsigned char f4; char unk5[2]; unsigned char f7; int unk8[3]; struct TUPLE *f14; };
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; TUPLE *fc; unsigned char f10; char unk11[3]; SYM *f14; TUPLE *f18; TUPLE *f1c; };

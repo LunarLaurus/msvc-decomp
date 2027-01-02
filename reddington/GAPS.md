@@ -16,19 +16,23 @@ entry. That walk is a script outside this repository, and its word is not a matc
 4. **One block of the object that stands twice in the target**, or the reverse, such as a lone `ret`: "is the
    counterpart of code that also equals" or "is the counterpart of two places in the object".
    Cases: `1070285f`, `1070233f`, `1071f99f`, `1073b368`, `10759394`,
-   `10763185`, `1079734d`, `1070ab0a`.
+   `10763185`, `1079734d`, `1070ab0a`, `1074c830`, `1070d39c`,
+   `10708bf3`, `10722dc2`, `1074b6f2`, `10755a75`.
 5. **Bytes inside the listed size that no branch reaches**: "is neither compared, a followed jump nor padding".
    Cases: `1070d833`, `10713651`, `10743363`, `1078dc8d`, `1072208d`,
-   `10774bbd`, `1078d62d`.
+   `10774bbd`, `1078d62d`, `1077483c`.
 6. **The filter and handler of `__try`, moved away from their function.** "data table referenced at ...: the pointer at
    address ... refers into the function". Cases: `107577bb`, `107578b8`.
 7. **A call that never returns, as the last instruction of a moved block.** The object goes on with the code behind the
    call of a `__declspec(noreturn)` function, and the target has an unrelated block there. Cases: `10701193`, `10796efc`,
    `107572af`, `10757bf1`.
-8. **A call to a function that the symbol map does not hold.** "the fixup at address ... to
-   `?fn_10701bcd@@YIPAUTUPLE@@G_J@Z`, which the symbol map does not hold cannot be resolved". Cases: `10747c6a`,
-   `10755a75`, `10755b7b`.
+8. **A decorated name with an `__int64` parameter.** "the fixup at address ... to
+   `?fn_10701bcd@@YIPAUTUPLE@@G_J@Z`, which the symbol map does not hold cannot be resolved", although
+   `--symbols-from-names` is given and the table has `fn_10701bcd`. Perhaps the `_J` stops the reading of the name.
+   Got round by naming it in `symbols.toml`; `__allshr` is there too. With both, 9 functions are `SAME-MOVED`.
 9. **Not sorted by cause yet.** Cases: `107044e1` ("the instruction at 0x10704518 differs") and `1078dcf0` ("the
    object's code at offset 56 has no counterpart in the target"; its jump table has an unused entry, so perhaps kind 1).
+   Also `1070791f`, `1071c5b3` and `1078c6a3` ("the instruction at ... differs"), and `10757d4b` ("the fixup at
+   0x107835a4 to ... has another value in the target").
 
 The causes named under 1 and 2 are read from the messages and the two codes, not from the gate's source.

@@ -1,7 +1,5 @@
 // 0x10739da7 OPEN flags=/O2 /Gr /Ow size=189
-// OPEN: blocks moved after linking, and the gate does not follow them to the end:
-// the fixup at address 0x1076bac2 to "?fn_10701bcd@@YIPAUTUPLE@@G...
-// DISTANCE order=148 size=371 slots=0 regs_local=0 regs_eval=1 bytes=89
+// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
 // MdmRemoveOrModifyDef in the debug symbols of a later release of this program.
 struct SYM { int unk0; char f4; char unk5[47]; struct TUPLE *f34; };
 struct TUPLE { TUPLE *next; int f4; unsigned char f8; char unk9; unsigned short fa; TUPLE *fc; int unk10; SYM *f14; union { TUPLE *f18; SYM *f18s; int f18i; }; TUPLE *f1c; };
