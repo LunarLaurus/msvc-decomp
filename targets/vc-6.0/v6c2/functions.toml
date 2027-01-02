@@ -1706,6 +1706,14 @@ flags = "/O2 /Gr /Ow"
 symbol = "fn_107445c5"
 
 [[function]]
+name = "v6c2_10744749"
+source = "targets/vc-6.0/v6c2/src/v6c2_10744749.cpp"
+address = "0x10744749"
+size = 89
+flags = "/O2 /Gr /Oa"
+symbol = "fn_10744749"
+
+[[function]]
 name = "v6c2_10744928"
 source = "targets/vc-6.0/v6c2/src/v6c2_10744928.cpp"
 address = "0x10744928"
@@ -1807,6 +1815,13 @@ address = "0x107497b2"
 size = 74
 flags = "/O2 /Gr /Ow"
 symbol = "fn_107497b2"
+
+[[function]]
+name = "v6c2_1074ad69"
+source = "targets/vc-6.0/v6c2/src/v6c2_1074ad69.cpp"
+address = "0x1074ad69"
+size = 97
+flags = "/O2 /Gr /Ow"
 
 [[function]]
 name = "v6c2_1074bc0c"
@@ -1949,6 +1964,20 @@ address = "0x1074fe78"
 size = 12
 flags = "/O2 /Gr /Ow"
 symbol = "fn_1074fe78"
+
+[[function]]
+name = "v6c2_1074fe84"
+source = "targets/vc-6.0/v6c2/src/v6c2_1074fe84.cpp"
+address = "0x1074fe84"
+size = 105
+flags = "/O2 /Gr /Ow"
+
+[[function]]
+name = "v6c2_1074ff88"
+source = "targets/vc-6.0/v6c2/src/v6c2_1074ff88.cpp"
+address = "0x1074ff88"
+size = 51
+flags = "/O2 /Gr /Ow"
 
 [[function]]
 name = "v6c2_10750132"
@@ -4143,6 +4172,22 @@ source = "targets/vc-6.0/v6c2/src/v6c2_10796518.cpp"
 address = "0x10796518"
 size = 60
 flags = "/O2 /Oy /G5 /Gy"
+
+[[function]]
+name = "v6c2_10796989"
+source = "targets/vc-6.0/v6c2/src/v6c2_10796989.cpp"
+address = "0x10796989"
+size = 21
+flags = "/O2 /Gr /Ow"
+symbol = "fn_10796989"
+
+[[function]]
+name = "v6c2_1079699e"
+source = "targets/vc-6.0/v6c2/src/v6c2_1079699e.cpp"
+address = "0x1079699e"
+size = 29
+flags = "/O2 /Gr /Ow"
+symbol = "fn_1079699e"
 
 [[function]]
 name = "v6c2_10796a5d"
