@@ -286,3 +286,39 @@ address = "0x107a0a1c"
 [[symbol]]
 name = "??_C@_04MEDD@save?$AA@"
 address = "0x107a0a24"
+
+[[symbol]]
+name = "??_C@_02FGOD@DT?$AA@"
+address = "0x107a6d46"
+
+[[symbol]]
+name = "??_C@_02FGCI@DQ?$AA@"
+address = "0x107a6d4a"
+
+[[symbol]]
+name = "??_C@_02PPJD@DD?$AA@"
+address = "0x107a6d4e"
+
+[[symbol]]
+name = "??_C@_04MDEH@?$DL?5?$CFg?$AA@"
+address = "0x107a969c"
+
+[[symbol]]
+name = "??_C@_07OIIC@0?$CF?48lxr?$AA@"
+address = "0x107a96a4"
+
+[[symbol]]
+name = "??_C@_0N@PNFP@0?$CF?48lx?$CF?48lxr?$AA@"
+address = "0x107a96ac"
+
+[[symbol]]
+name = "??_C@_05PCPP@?$DL?5?$CFLg?$AA@"
+address = "0x107a96bc"
+
+[[symbol]]
+name = "??_C@_0BB@OBDL@0?$CF?48lx?$CF?48lx?$CF?44xr?$AA@"
+address = "0x107a96c4"
+
+[[symbol]]
+name = "??_C@_0BM@IKHL@E?3?28168?2vc98?2p2?2src?2P2?2fg?4c?$AA@"
+address = "0x107a9174"
