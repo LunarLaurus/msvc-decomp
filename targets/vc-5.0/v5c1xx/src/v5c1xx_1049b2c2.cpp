@@ -1,5 +1,4 @@
-// 0x1049b2c2 OPEN flags=/O2 size=106
-// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks (patches/reddington/0007).
+// 0x1049b2c2 MATCH flags=/O2 size=106
 struct S1;
 struct S2;
 struct S3;
@@ -12,39 +11,14 @@ int fn_1048523a(S1 *);
 
 int fn_1049b2c2(S1 *a)
 {
-    S2 *v0;
-
-    if (a->f8 == g_104cc498) {
-        goto L1049b325;
+    if (a->f8 != g_104cc498 && a->f2 & 4 && !(a->f20->f3e & 0x40) && !(a->f20->f3f & 8)) {
+        if (!a->f20->f28 && !fn_1049b282(a)) {
+            return 2;
+        }
+        if (!a->f10->fc || !a->f20->f34) {
+            fn_1048523a(a);
+        }
+        return 0;
     }
-    if (!(a->f2 & 4)) {
-        goto L1049b325;
-    }
-    v0 = a->f20;
-    if ((v0->f3e & 0x40)) {
-        goto L1049b325;
-    }
-    if ((v0->f3f & 8)) {
-        goto L1049b325;
-    }
-    if (v0->f28) {
-        goto L1049b304;
-    }
-    if (fn_1049b282(a)) {
-        goto L1049b304;
-    }
-    return 2;
-L1049b304:
-    if (!a->f10->fc) {
-        goto L1049b318;
-    }
-    if (a->f20->f34) {
-        goto L1049b321;
-    }
-L1049b318:
-    fn_1048523a(a);
-L1049b321:
-    return 0;
-L1049b325:
     return 1;
 }

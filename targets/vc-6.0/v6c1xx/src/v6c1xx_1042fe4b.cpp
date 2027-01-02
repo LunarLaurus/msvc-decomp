@@ -1,5 +1,4 @@
-// 0x1042fe4b OPEN flags=/O2 size=66
-// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
+// 0x1042fe4b MATCH flags=/O2 size=66
 typedef struct S1 S1;
 typedef struct S2 S2;
 typedef struct S3 S3;
