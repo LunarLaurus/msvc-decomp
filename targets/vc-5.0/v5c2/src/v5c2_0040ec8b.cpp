@@ -1,19 +1,47 @@
-// 0x0040ec8b OPEN flags=/O2 /Gr /Ow size=71
-// OPEN: blocks moved after linking. SAME-MOVED with --moved-blocks.
-typedef struct S1 S1;
-typedef struct S2 S2;
-typedef struct S3 S3;
-struct S1 { int unk0; int unk4; short unk8; unsigned short fa; };
-struct S2 { int unk0[10]; S3 *f28; };
-struct S3 { int unk0; int unk4; char f8; char unk9; short unka; int unkc; int unk10; int unk14; int f18; int f1c; };
-int fn_00401471(short, int, int, int);
-int fn_004015d6(S3 *);
-int fn_004022b4(int, S1 *, int);
+// 0x0040ec8b MATCH flags=/O2 /Oy /G5 /Gy size=71
+#include <string.h>
 
-int fn_0040ec8b(int p1, S1 *p2, S2 *p3)
+struct EC6_NODE {
+    struct EC6_NODE *next;
+    unsigned int op;
+    unsigned char kind;
+    unsigned char flags09;
+    unsigned short ty;
+    struct EC6_NODE *prev0c;
+    unsigned short f10;
+    unsigned char pad12[2];
+    void *f14;
+    void *f18;
+    void *f1c;
+    int f20;
+    int f24;
+    void *f28;
+    unsigned char pad2c[0x20];
+    void *f4c;
+};
+
+struct EC6_NODE64 {
+    void *next;
+    unsigned int op;
+    unsigned char kind;
+    unsigned char flags09;
+    unsigned short ty;
+    void *prev0c;
+    unsigned short f10;
+    unsigned char pad12[2];
+    void *f14;
+    __int64 val18;
+};
+
+extern "C" EC6_NODE *__fastcall fn_00401471(unsigned short ty, __int64 val);
+extern EC6_NODE *__fastcall fn_004015d6(EC6_NODE *n);
+extern void __fastcall fn_004022b4(EC6_NODE *n, EC6_NODE *oldp, EC6_NODE *rep);
+
+void __fastcall ReplaceOperandWithVal(EC6_NODE *n, EC6_NODE *dst, EC6_NODE *src)
 {
-    S3 *v1;
-
-    v1 = p3->f28;
-    return v1->f8 != 7 ? fn_004022b4(p1, p2, fn_004015d6(v1)) : fn_004022b4(p1, p2, fn_00401471(p2->fa, v1->f1c, v1->f18, p3->f28->f1c));
+    EC6_NODE64 *val = (EC6_NODE64 *)src->f28;
+    if (val->kind == 7)
+        fn_004022b4(n, dst, fn_00401471(dst->ty, val->val18));
+    else
+        fn_004022b4(n, dst, fn_004015d6((EC6_NODE *)val));
 }

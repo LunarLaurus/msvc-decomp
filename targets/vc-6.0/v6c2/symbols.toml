@@ -1,1 +1,13 @@
 # Names that no address spells, and where C2.DLL has them. Names and addresses only: no bytes.
+
+# The run-time helper the compiler calls by itself to shift an unsigned __int64 right.
+
+[[symbol]]
+name = "__aullshr"
+address = "0x1070292d"
+
+# The same for a shift to the left.
+
+[[symbol]]
+name = "__allshl"
+address = "0x10701c5c"
